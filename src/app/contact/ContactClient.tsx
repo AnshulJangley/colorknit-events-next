@@ -171,32 +171,17 @@ export default function ContactClient() {
                         />
                       </div>
 
-                      {/* Preferred City & Preferred Date */}
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        <div>
-                          <label className="text-[13px] font-medium text-gray-700 block mb-1.5">
-                            Preferred City
-                          </label>
-                          <input
-                            type="text"
-                            value={form.city}
-                            onChange={(e) => update('city', e.target.value)}
-                            placeholder="e.g. Pune, Mumbai, Goa..."
-                            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[14.5px] text-gray-800 placeholder:text-gray-300 focus:outline-none focus:border-[#800020] focus:ring-2 focus:ring-[#800020]/15 transition"
-                          />
-                        </div>
-
-                        <div>
-                          <label className="text-[13px] font-medium text-gray-700 block mb-1.5">
-                            Preferred Date
-                          </label>
-                          <input
-                            type="date"
-                            value={form.date}
-                            onChange={(e) => update('date', e.target.value)}
-                            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[14.5px] text-gray-800 focus:outline-none focus:border-[#800020] focus:ring-2 focus:ring-[#800020]/15 transition bg-white"
-                          />
-                        </div>
+                      {/* Preferred Date */}
+                      <div>
+                        <label className="text-[13px] font-medium text-gray-700 block mb-1.5">
+                          Preferred Date
+                        </label>
+                        <input
+                          type="date"
+                          value={form.date}
+                          onChange={(e) => update('date', e.target.value)}
+                          className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[14.5px] text-gray-800 focus:outline-none focus:border-[#800020] focus:ring-2 focus:ring-[#800020]/15 transition bg-white"
+                        />
                       </div>
 
                       {/* Optional Message */}
