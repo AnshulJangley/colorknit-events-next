@@ -79,14 +79,14 @@ export default function CorporateEvents() {
     {
       title: "Dealer and Distributor Meets",
       desc: "Bring your channel partners together for business updates, product discussions, sales planning and relationship-building. We coordinate the event format, venue, branding and programme flow around your objectives.",
-      image: "/images/photo3.jpg",
+      image: "/images/website-photos/Corporate Event management/Dealer and Distributor Meets.JPG",
       icon: Users,
       link: "/contact",
     },
     {
       title: "Client Engagement Events",
       desc: "From professional gatherings to appreciation events, we help shape an environment that encourages interaction and strengthens business relationships.",
-      image: "/images/photo1.jpg",
+      image: "/images/website-photos/Corporate Event management/Client Engagement Events.JPG",
       icon: Sparkles,
       link: "/contact",
     },

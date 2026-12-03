@@ -77,7 +77,7 @@ export default function MicePage() {
     {
       title: "Dealer & Distributor Conferences",
       desc: "We plan seamless dealer and distributor events, making sure that they receive the best service and have a lasting impression about your brand and its products.",
-      image: "/images/photo3.jpg",
+      image: "/images/website-photos/MICE Event Management/Dealer & Distributor Conferences.JPG",
       link: "#contact",
     },
     {

@@ -59,31 +59,31 @@ export default function SportsPage() {
     {
       title: "Sports Tournament Management",
       desc: "ColorKnit Events helps organise sports tournaments for companies, educational institutions, clubs and other organisations. We discuss the competition format and requirements to create an event that suits your participants.",
-      image: "/images/highlight4.jpg",
+      image: "/images/website-photos/Sports Event Management/Sports Tournament Management.JPG",
       link: "#contact",
     },
     {
       title: "Cricket League Management",
       desc: "Be it a turf at the top of a high rise or a mini stadium curated as per your employee strength, we plan every detail based on your preferred format, number of teams, venue and participant requirements.",
-      image: "/images/photo8.jpg",
+      image: "/images/website-photos/Sports Event Management/Cricket League Management.jpg",
       link: "#contact",
     },
     {
       title: "Football League Management",
       desc: "ColorKnit Events helps coordinate football tournaments and leagues based on the number of participating teams, competition format, venue and schedule.",
-      image: "/images/card5.jpg",
+      image: "/images/website-photos/Sports Event Management/Football League Management.jpg",
       link: "#contact",
     },
     {
       title: "Badminton Competition Management",
       desc: "We help organise badminton competitions for companies, schools, colleges and other groups, coordinating indoor courts, tournament brackets, and certified match officials.",
-      image: "/images/photo1.jpg",
+      image: "/images/website-photos/Sports Event Management/Badminton Competition Management.jpg",
       link: "#contact",
     },
     {
       title: "Adventure Sports Competitions",
       desc: "The adrenaline rush says it all when it comes to adventure sports. ColorKnit Events plans adventure sports competitions and activity-based experiences according to the nature of the activity, participant profile, venue and event objectives.",
-      image: "/images/photo4.jpg",
+      image: "/images/website-photos/Sports Event Management/adventure.jpg",
       link: "#contact",
     },
   ];

@@ -41,11 +41,11 @@ export default function AboutPage() {
 
   const galleryImages = [
     { src: "/images/photo5.jpg", title: "Corporate Stage Production", category: "Corporate Events" },
-    { src: "/images/photo3.jpg", title: "Custom Exhibition Fabrication", category: "Exhibitions" },
-    { src: "/images/highlight3.jpg", title: "Grand Wedding Decor", category: "Weddings" },
-    { src: "/images/card1.jpg", title: "Bespoke Corporate Gifting", category: "Corporate Gifting" },
-    { src: "/images/highlight4.jpg", title: "Sports Tournament Management", category: "Sports" },
-    { src: "/images/photo2.jpg", title: "National MICE Conference", category: "MICE" },
+    { src: "/images/website-photos/About us/Custom Exhibition Fabrication.JPG", title: "Custom Exhibition Fabrication", category: "Exhibitions" },
+    { src: "/images/website-photos/About us/Grand Wedding Decor.jpg", title: "Grand Wedding Decor", category: "Weddings" },
+    { src: "/images/website-photos/About us/Bespoke Corporate Gifting.jpg", title: "Bespoke Corporate Gifting", category: "Corporate Gifting" },
+    { src: "/images/website-photos/About us/Sports Tournament Management.JPG", title: "Sports Tournament Management", category: "Sports" },
+    { src: "/images/website-photos/About us/MICE & CONFERENCES.jpg", title: "National MICE Conference", category: "MICE" },
   ];
 
   const clientLogos = [

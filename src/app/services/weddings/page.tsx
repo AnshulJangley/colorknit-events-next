@@ -58,37 +58,37 @@ export default function WeddingsPage() {
     {
       title: "Full Wedding Planning",
       desc: "From the initial concept to the final event-day arrangements, we coordinate the major planning elements, timelines, vendors and celebration requirements around your preferences and budget.",
-      image: "/images/highlight3.jpg",
+      image: "/images/website-photos/Wedding Event Management/Full Wedding Planning.jpg",
       icon: Sparkles,
     },
     {
       title: "Catering Coordination",
       desc: "More than a basic requirement, wedding food is a platform to bring families and guests together for never ending chit chat . We coordinate catering requirements, menu discussions, cuisine preferences and service arrangements with the selected catering team.",
-      image: "/images/card1.jpg",
+      image: "/images/website-photos/Wedding Event Management/Catering Coordination.jpg",
       icon: Utensils,
     },
     {
       title: "Photography and Videography",
       desc: "Your wedding deserves to be remembered beyond the day itself. We coordinate photography and videography arrangements to capture ceremonies, candid interactions, family moments and important details.",
-      image: "/images/photo3.jpg",
+      image: "/images/website-photos/Wedding Event Management/Photography and Videography.jpg",
       icon: Camera,
     },
     {
       title: "Destination Wedding Planning",
       desc: "A destination wedding is more than a celebration; it’s a beautiful experience shared with the people who matter most. We take care of every detail, from planning to execution, so you can be present in every moment and make memories that last a lifetime.",
-      image: "/images/photo5.jpg",
+      image: "/images/website-photos/Wedding Event Management/Destination Wedding Planning.jpg",
       icon: MapPin,
     },
     {
       title: "Guest Hospitality",
       desc: "From invitations and attendance confirmations to arrival coordination, accommodation assistance and guest support, we help make the experience comfortable for the people celebrating with you.",
-      image: "/images/photo7.jpg",
+      image: "/images/website-photos/Wedding Event Management/Guest Hospitality.png",
       icon: Users,
     },
     {
       title: "Artist and Entertainment Management",
       desc: "Music and performances add personality to wedding celebrations. We coordinate artist selection, DJ arrangements, entertainment schedules and on-ground requirements according to the event plan.",
-      image: "/images/card4.jpg",
+      image: "/images/website-photos/Wedding Event Management/Artist and Entertainment in wedding.jpg",
       icon: Music,
     },
   ];

@@ -54,19 +54,19 @@ export default function ExhibitionsPage() {
     {
       title: "Exhibition Stall Design and 3D Visualisation",
       desc: "We develop stall concepts that reflect your brand, product display needs and exhibition objectives. Where required, 3D visualisation helps you review the proposed layout, visual elements and use of space before fabrication begins.",
-      image: "/images/photo3.jpg",
+      image: "/images/website-photos/Exhibition Planning & Management/Exhibition Stall Design and 3D Visualisation.webp",
       link: "#contact",
     },
     {
       title: "Stall Fabrication and Production",
       desc: "We coordinate the production of stall structures, counters, display units and other agreed design elements, with attention to the approved concept, materials and event specifications.",
-      image: "/images/photo6.jpg",
+      image: "/images/website-photos/Exhibition Planning & Management/Stall Fabrication and Production.JPG",
       link: "#contact",
     },
     {
       title: "Logistics and On-Site Project Management",
       desc: "We coordinate material movement, delivery schedules, setup requirements and on-site support within the agreed project scope, helping address practical issues as the exhibition approaches and during the event.",
-      image: "/images/photo7.jpg",
+      image: "/images/website-photos/Exhibition Planning & Management/On site Project Management.JPG",
       link: "#contact",
     },
   ];
