@@ -8,16 +8,16 @@ import FaqAccordion from "@/components/FaqAccordion";
 import PartnerBanner from "@/components/PartnerBanner";
 
 export const metadata: Metadata = {
-  title: "Colorknit – #1 Corporate Event Management Company in Pune | Pan India",
+  title: "Corporate Event Management Company in Pune | ColorKnit",
   description:
-    "Colorknit is a leading corporate event management company in Pune with 18+ years of experience and 3,600+ events executed across India. Specialists in annual days, conferences, product launches, employee engagement & MICE.",
+    "Looking for a corporate event management company in Pune? ColorKnit plans conferences, annual days, dealer meets and launches across India.",
   alternates: {
     canonical: "https://www.colorknit.in",
   },
   openGraph: {
-    title: "Colorknit – #1 Corporate Event Management Company in Pune | Pan India",
+    title: "Corporate Event Management Company in Pune | ColorKnit",
     description:
-      "18+ years of excellence in corporate event management. Colorknit delivers impactful conferences, annual days, product launches & employee engagement events across India.",
+      "Looking for a corporate event management company in Pune? ColorKnit plans conferences, annual days, dealer meets and launches across India.",
     url: "https://www.colorknit.in",
     siteName: "Colorknit – Corporate Event Management Company",
     images: [
