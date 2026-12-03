@@ -313,18 +313,20 @@ export default function Home() {
                 <div key={track} className="flex w-max gap-6 animate-marquee-lr group-hover:[animation-play-state:paused]">
                   {[
                     "oie_4f0yDxTfOU9V.webp",
-                    "oie_OV94nmdAgb7m.webp",
                     "oie_fOMtanGo2lIp.webp",
                     "oie_gtt8Bg6H4kcl.webp",
                     "oie_MiRxT9q2fAff.webp",
-                    "oie_nBJ8X9qgakjW.webp"
+                    "oie_nBJ8X9qgakjW.webp",
+                    "oie_OV94nmdAgb7m.webp",
+                    "oie_UuUaFNPUpi9r.webp",
+                    "oie_VoKy5ZfvnoJm.webp"
                   ].map((filename, index) => (
-                    <div key={`${track}-${index}`} className="w-[160px] h-[160px] shrink-0 flex items-center justify-center border border-gray-100 p-2 shadow-sm bg-white">
-                      <div className="w-full h-full border border-gray-300 flex items-center justify-center p-4 bg-white">
+                    <div key={`${track}-${index}`} className="w-[220px] h-[180px] shrink-0 flex items-center justify-center border border-gray-100 p-2 shadow-sm bg-white">
+                      <div className="w-full h-full border border-gray-300 flex items-center justify-center p-2 bg-white">
                         <div className="relative w-full h-full">
                           <Image 
                             src={`/images/clients/${filename}`} 
-                            alt={`Client logo ${index + 1}`}
+                            alt={`ColorKnit Client ${index + 1}`}
                             fill
                             className="object-contain transition-transform duration-300 hover:scale-105"
                           />
