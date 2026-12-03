@@ -81,12 +81,6 @@ export default function MicePage() {
       link: "#contact",
     },
     {
-      title: "Annual Sales Meetings",
-      desc: "We help businesses create organised sales gatherings where important messages, team achievements and future plans receive the attention they deserve.",
-      image: "/images/photo4.jpg",
-      link: "#contact",
-    },
-    {
       title: "Product Launch Conferences",
       desc: "From business presentations to product unveiling experiences, we help bring the different elements of your launch together.",
       image: "/images/photo5.jpg",
