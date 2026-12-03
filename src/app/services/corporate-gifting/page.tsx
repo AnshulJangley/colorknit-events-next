@@ -78,24 +78,10 @@ export default function CorporateGiftingPage() {
       link: "#contact",
     },
     {
-      title: "Corporate Return Gifts",
-      tagline: "Thoughtful Keepsakes for Corporate Events.",
-      desc: "We have a curated menu to explore return gift options based on the type of event, recipient profile, quantity and available budget.",
-      image: "/images/card4.jpg",
-      link: "#contact",
-    },
-    {
       title: "Corporate Trophies & Awards",
       tagline: "Honour Achievements With Distinction.",
       desc: "Our customized trophy and award options always suit best for employee recognition programmes, annual functions, corporate celebrations and special achievements.",
       image: "/images/photo7.jpg",
-      link: "#contact",
-    },
-    {
-      title: "Employee Appreciation & Client Gifting",
-      tagline: "Strengthening Professional Connections.",
-      desc: "We help businesses explore suitable gifting options for employee appreciation, client relationships and special business occasions.",
-      image: "/images/photo1.jpg",
       link: "#contact",
     },
   ];
