@@ -62,12 +62,6 @@ export default function WeddingsPage() {
       icon: Sparkles,
     },
     {
-      title: "Wedding Decor and Florals",
-      desc: "We make your dream wedding setup come true through thoughtfully selected flowers, stage styling, mandap design, lighting, drapes and venue decor. Each detail contributes to the overall look and feel of your celebration.",
-      image: "/images/photo4.jpg",
-      icon: Heart,
-    },
-    {
       title: "Catering Coordination",
       desc: "More than a basic requirement, wedding food is a platform to bring families and guests together for never ending chit chat . We coordinate catering requirements, menu discussions, cuisine preferences and service arrangements with the selected catering team.",
       image: "/images/card1.jpg",
@@ -90,12 +84,6 @@ export default function WeddingsPage() {
       desc: "From invitations and attendance confirmations to arrival coordination, accommodation assistance and guest support, we help make the experience comfortable for the people celebrating with you.",
       image: "/images/photo7.jpg",
       icon: Users,
-    },
-    {
-      title: "Wedding Stationery",
-      desc: "Set the tone for your celebration with coordinated invitations, save-the-dates, welcome cards, event itineraries and other stationery that reflects your wedding style.",
-      image: "/images/photo8.jpg",
-      icon: Mail,
     },
     {
       title: "Artist and Entertainment Management",
