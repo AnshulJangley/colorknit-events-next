@@ -86,18 +86,6 @@ export default function SportsPage() {
       image: "/images/photo4.jpg",
       link: "#contact",
     },
-    {
-      title: "School, College & University Sports Events",
-      desc: "We help schools, colleges and universities plan sporting events that bring students, teachers and participants together with well-coordinated logistics and athletics schedules.",
-      image: "/images/photo2.jpg",
-      link: "#contact",
-    },
-    {
-      title: "Corporate Sports Event Management",
-      desc: "ColorKnit Events helps businesses plan corporate sports activities based on employee engagement objectives, available time and budget, promoting team spirit and fitness.",
-      image: "/images/photo3.jpg",
-      link: "#contact",
-    },
   ];
 
   const whyChoosePoints = [
