@@ -306,28 +306,35 @@ export default function Home() {
             Over the past 18+ years, Colorknit has had the privilege of working with top-tier organizations along with a diverse range of startups and global brands.
           </p>
 
-          <div className="flex flex-wrap justify-center gap-6 max-w-[1200px] mx-auto mb-12 px-4">
-            {[
-              "oie_4f0yDxTfOU9V.webp",
-              "oie_OV94nmdAgb7m.webp",
-              "oie_fOMtanGo2lIp.webp",
-              "oie_gtt8Bg6H4kcl.webp",
-              "oie_MiRxT9q2fAff.webp",
-              "oie_nBJ8X9qgakjW.webp"
-            ].map((filename, index) => (
-              <div key={index} className="w-[160px] h-[160px] flex items-center justify-center border border-gray-100 p-2 shadow-sm">
-                <div className="w-full h-full border border-gray-300 flex items-center justify-center p-4 bg-white">
-                  <div className="relative w-full h-full">
-                    <Image 
-                      src={`/images/clients/${filename}`} 
-                      alt={`Client logo ${index + 1}`}
-                      fill
-                      className="object-contain filter grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition-all duration-300 hover:scale-105"
-                    />
-                  </div>
+          {/* Marquee Container */}
+          <div className="overflow-hidden w-full max-w-full relative py-4 mb-12 group">
+            <div className="flex w-max gap-6 px-4">
+              {[0, 1].map((track) => (
+                <div key={track} className="flex w-max gap-6 animate-marquee-lr group-hover:[animation-play-state:paused]">
+                  {[
+                    "oie_4f0yDxTfOU9V.webp",
+                    "oie_OV94nmdAgb7m.webp",
+                    "oie_fOMtanGo2lIp.webp",
+                    "oie_gtt8Bg6H4kcl.webp",
+                    "oie_MiRxT9q2fAff.webp",
+                    "oie_nBJ8X9qgakjW.webp"
+                  ].map((filename, index) => (
+                    <div key={`${track}-${index}`} className="w-[160px] h-[160px] shrink-0 flex items-center justify-center border border-gray-100 p-2 shadow-sm bg-white">
+                      <div className="w-full h-full border border-gray-300 flex items-center justify-center p-4 bg-white">
+                        <div className="relative w-full h-full">
+                          <Image 
+                            src={`/images/clients/${filename}`} 
+                            alt={`Client logo ${index + 1}`}
+                            fill
+                            className="object-contain transition-transform duration-300 hover:scale-105"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  ))}
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
 
           <Link 
