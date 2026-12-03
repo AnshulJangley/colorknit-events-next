@@ -7,25 +7,25 @@ import Footer from "@/components/Footer";
 import PartnerBanner from "@/components/PartnerBanner";
 
 export const metadata: Metadata = {
-  title: "About ColorKnit Events | Event Management Company in Pune",
+  title: "About ColorKnit | Event Management Experts in Pune",
   description:
-    "Get to know ColorKnit Events, an event management company in Pune offering corporate events, exhibitions, weddings, corporate gifting, sports and MICE event solutions.",
+    "Meet ColorKnit Events, an event management company in Pune creating corporate events, exhibitions, weddings and memorable experiences across India.",
   alternates: {
     canonical: "https://www.colorknit.in/about",
   },
   openGraph: {
-    title: "About ColorKnit Events | Event Management Company in Pune",
+    title: "About ColorKnit | Event Management Experts in Pune",
     description:
-      "Get to know ColorKnit Events, an event management company in Pune offering corporate events, exhibitions, weddings, corporate gifting, sports and MICE event solutions.",
+      "Meet ColorKnit Events, an event management company in Pune creating corporate events, exhibitions, weddings and memorable experiences across India.",
     url: "https://www.colorknit.in/about",
     type: "website",
     images: ["/images/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "About ColorKnit Events | Event Management Company in Pune",
+    title: "About ColorKnit | Event Management Experts in Pune",
     description:
-      "Get to know ColorKnit Events, an event management company in Pune offering corporate events, exhibitions, weddings, corporate gifting, sports and MICE event solutions.",
+      "Meet ColorKnit Events, an event management company in Pune creating corporate events, exhibitions, weddings and memorable experiences across India.",
     images: ["/images/og-image.jpg"],
   },
 };
