@@ -15,15 +15,11 @@ function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
 
 const services = [
   { title: "Corporate Event Management", href: "/corporate-events" },
-  { title: "Annual Day & Gala Events",   href: "/annual-day-gala-events" },
-  { title: "Town Hall & R&R Events",     href: "/town-hall-rr" },
-  { title: "Employee Engagement",        href: "/employee-engagement" },
-  { title: "Family Day Outing",          href: "/family-day-outing" },
-  { title: "Wedding Event Management",   href: "/services/weddings" },
-  { title: "MICE & Conferences",         href: "/services/mice" },
-  { title: "Exhibitions & Expos",        href: "/services/exhibitions" },
-  { title: "Sports Events",              href: "/services/sports" },
-  { title: "Corporate Gifting",          href: "/services/corporate-gifting" },
+  { title: "Exhibition Stall Design & Fabrication", href: "/services/exhibitions" },
+  { title: "Wedding Event Management", href: "/services/weddings" },
+  { title: "Corporate Gifting Services", href: "/services/corporate-gifting" },
+  { title: "Sports Event Management", href: "/services/sports" },
+  { title: "MICE Event Management", href: "/services/mice" },
 ];
 
 export default function Header() {
