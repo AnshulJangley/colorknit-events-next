@@ -123,33 +123,9 @@ export default function Home() {
               From large-scale corporate conferences and annual day celebrations to themed galas, product launches, and dealer meets, Colorknit transforms every event into an unforgettable experience. We are your complete event management partner — from concept to curtain call.
             </p>
             
-            <p className="max-w-4xl text-base text-gray-500 mb-20 leading-relaxed px-4">
+            <p className="max-w-4xl text-base text-gray-500 leading-relaxed px-4">
               Recognized as one of India's premier corporate event management companies, our experienced team based in Pune has successfully delivered 3,600+ events for Fortune 500 companies, growing startups, and global brands across every major city in India.
             </p>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-[1200px] mx-auto w-full px-4">
-            {[
-              { src: "/images/card1.jpg", label: "CORPORATE PROGRAMS" },
-              { src: "/images/card2.jpg", label: "MICE & CONFERENCES" },
-              { src: "/images/card3.jpg", label: "ENGAGEMENT EVENTS" },
-              { src: "/images/card4.jpg", label: "ARTIST MANAGEMENT" },
-              { src: "/images/card5.jpg", label: "CORPORATE THEME EVENTS" },
-              { src: "/images/card6.jpg", label: "ANNUAL DAY PARTIES" },
-            ].map((card, index) => (
-              <div key={index} className="relative w-full h-[300px] rounded overflow-hidden group shadow-md bg-white">
-                <Image 
-                  src={card.src} 
-                  alt={card.label} 
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-300"
-                />
-                <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 bg-white px-5 py-3 rounded-sm shadow-sm flex items-center justify-center gap-3 w-[85%] border-t-[4px] border-transparent mb-5">
-                  <div className="w-[3px] h-4 bg-red-600"></div>
-                  <span className="text-[#058e9b] text-[13px] font-bold tracking-wider">{card.label}</span>
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
