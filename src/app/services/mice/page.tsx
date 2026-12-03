@@ -8,25 +8,25 @@ import FaqAccordion from "@/components/FaqAccordion";
 import PartnerBanner from "@/components/PartnerBanner";
 
 export const metadata: Metadata = {
-  title: "MICE Event Management in Pune | Meetings & Conferences – ColorKnit",
+  title: "MICE Event Management Services in Pune | ColorKnit Events",
   description:
-    "Looking for MICE event management in Pune? ColorKnit plans corporate meetings, conferences, exhibitions, dealer meets, sales meetings and business events.",
+    "Plan meetings, incentives, conferences and exhibitions with MICE event management in Pune by ColorKnit, with coordinated planning and execution.",
   alternates: {
     canonical: "https://www.colorknit.in/services/mice",
   },
   openGraph: {
-    title: "MICE Event Management in Pune | Meetings & Conferences – ColorKnit",
+    title: "MICE Event Management Services in Pune | ColorKnit Events",
     description:
-      "Looking for MICE event management in Pune? ColorKnit plans corporate meetings, conferences, exhibitions, dealer meets, sales meetings and business events.",
+      "Plan meetings, incentives, conferences and exhibitions with MICE event management in Pune by ColorKnit, with coordinated planning and execution.",
     url: "https://www.colorknit.in/services/mice",
     type: "website",
     images: ["/images/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "MICE Event Management in Pune | Meetings & Conferences – ColorKnit",
+    title: "MICE Event Management Services in Pune | ColorKnit Events",
     description:
-      "Looking for MICE event management in Pune? ColorKnit plans corporate meetings, conferences, exhibitions, dealer meets, sales meetings and business events.",
+      "Plan meetings, incentives, conferences and exhibitions with MICE event management in Pune by ColorKnit, with coordinated planning and execution.",
     images: ["/images/og-image.jpg"],
   },
 };

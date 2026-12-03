@@ -10,14 +10,14 @@ import PartnerBanner from "@/components/PartnerBanner";
 export const metadata: Metadata = {
   title: "Event Management Services in Pune | ColorKnit Events",
   description:
-    "Explore ColorKnit Events' services in Pune, including corporate events, exhibitions, weddings, corporate gifting, sports events and MICE event management.",
+    "Explore event management services in Pune by ColorKnit, from corporate events and exhibitions to weddings, sports events, MICE and gifting.",
   alternates: {
     canonical: "https://www.colorknit.in/services",
   },
   openGraph: {
     title: "Event Management Services in Pune | ColorKnit Events",
     description:
-      "Explore ColorKnit Events' services in Pune, including corporate events, exhibitions, weddings, corporate gifting, sports events and MICE event management.",
+      "Explore event management services in Pune by ColorKnit, from corporate events and exhibitions to weddings, sports events, MICE and gifting.",
     url: "https://www.colorknit.in/services",
     type: "website",
     images: ["/images/og-image.jpg"],
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Event Management Services in Pune | ColorKnit Events",
     description:
-      "Explore ColorKnit Events' services in Pune, including corporate events, exhibitions, weddings, corporate gifting, sports events and MICE event management.",
+      "Explore event management services in Pune by ColorKnit, from corporate events and exhibitions to weddings, sports events, MICE and gifting.",
     images: ["/images/og-image.jpg"],
   },
 };

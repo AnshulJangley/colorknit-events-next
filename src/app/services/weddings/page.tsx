@@ -8,26 +8,26 @@ import FaqAccordion from "@/components/FaqAccordion";
 import PartnerBanner from "@/components/PartnerBanner";
 
 export const metadata: Metadata = {
-  title: "Wedding Planner in Pune | Wedding Event Management – ColorKnit",
+  title: "Wedding Event Management in Pune | ColorKnit Weddings",
   description:
-    "Looking for a wedding planner in Pune? ColorKnit Weddings manages wedding planning, decor, catering, photography, destination weddings and guest hospitality.",
+    "Plan your celebration with wedding event management in Pune by ColorKnit Weddings, from creative decor and vendor coordination to seamless execution.",
   keywords: "Wedding Event Management, wedding planner in Pune, destination weddings Pune, wedding decor, catering coordination",
   alternates: {
     canonical: "https://www.colorknit.in/services/weddings",
   },
   openGraph: {
-    title: "Wedding Planner in Pune | Wedding Event Management – ColorKnit",
+    title: "Wedding Event Management in Pune | ColorKnit Weddings",
     description:
-      "Looking for a wedding planner in Pune? ColorKnit Weddings manages wedding planning, decor, catering, photography, destination weddings and guest hospitality.",
+      "Plan your celebration with wedding event management in Pune by ColorKnit Weddings, from creative decor and vendor coordination to seamless execution.",
     url: "https://www.colorknit.in/services/weddings",
     type: "website",
     images: ["/images/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wedding Planner in Pune | Wedding Event Management – ColorKnit",
+    title: "Wedding Event Management in Pune | ColorKnit Weddings",
     description:
-      "Looking for a wedding planner in Pune? ColorKnit Weddings manages wedding planning, decor, catering, photography, destination weddings and guest hospitality.",
+      "Plan your celebration with wedding event management in Pune by ColorKnit Weddings, from creative decor and vendor coordination to seamless execution.",
     images: ["/images/og-image.jpg"],
   },
 };

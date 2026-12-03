@@ -8,25 +8,25 @@ import PartnerBanner from "@/components/PartnerBanner";
 import { blogPosts } from "@/data/blogData";
 
 export const metadata: Metadata = {
-  title: "Event Management Blog & Guides | ColorKnit Events Pune",
+  title: "Event Management Blog & Guides in Pune | ColorKnit Events",
   description:
-    "Expert insights, planning guides, and industry trends on corporate events, family days, conferences, exhibition management, and event technology in Pune.",
+    "Read event management blogs and guides from ColorKnit for corporate event planning, industry trends, budgeting, technology and memorable experiences.",
   alternates: {
     canonical: "https://www.colorknit.in/blog",
   },
   openGraph: {
-    title: "Event Management Blog & Guides | ColorKnit Events Pune",
+    title: "Event Management Blog & Guides in Pune | ColorKnit Events",
     description:
-      "Expert insights, planning guides, and industry trends on corporate events, family days, conferences, exhibition management, and event technology in Pune.",
+      "Read event management blogs and guides from ColorKnit for corporate event planning, industry trends, budgeting, technology and memorable experiences.",
     url: "https://www.colorknit.in/blog",
     type: "website",
     images: ["/images/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Event Management Blog & Guides | ColorKnit Events Pune",
+    title: "Event Management Blog & Guides in Pune | ColorKnit Events",
     description:
-      "Expert insights, planning guides, and industry trends on corporate events, family days, conferences, exhibition management, and event technology in Pune.",
+      "Read event management blogs and guides from ColorKnit for corporate event planning, industry trends, budgeting, technology and memorable experiences.",
     images: ["/images/og-image.jpg"],
   },
 };

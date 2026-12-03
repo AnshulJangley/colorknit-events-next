@@ -8,25 +8,25 @@ import FaqAccordion from "@/components/FaqAccordion";
 import PartnerBanner from "@/components/PartnerBanner";
 
 export const metadata: Metadata = {
-  title: "Exhibition Planning & Management in Pune | ColorKnit Events",
+  title: "Exhibition Stall Design & Management in Pune | ColorKnit",
   description:
-    "ColorKnit Events offers exhibition planning and management in Pune — stall design, 3D visualization, fabrication, branding, installation and dismantling for trade shows, expos and corporate exhibitions.",
+    "Plan impactful exhibitions with exhibition stall design and management in Pune. ColorKnit handles concepts, fabrication, branding and installation.",
   alternates: {
     canonical: "https://www.colorknit.in/services/exhibitions",
   },
   openGraph: {
-    title: "Exhibition Planning & Management in Pune | ColorKnit Events",
+    title: "Exhibition Stall Design & Management in Pune | ColorKnit",
     description:
-      "ColorKnit Events offers exhibition planning and management in Pune — stall design, 3D visualization, fabrication, branding, installation and dismantling for trade shows, expos and corporate exhibitions.",
+      "Plan impactful exhibitions with exhibition stall design and management in Pune. ColorKnit handles concepts, fabrication, branding and installation.",
     url: "https://www.colorknit.in/services/exhibitions",
     type: "website",
     images: ["/images/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Exhibition Planning & Management in Pune | ColorKnit Events",
+    title: "Exhibition Stall Design & Management in Pune | ColorKnit",
     description:
-      "ColorKnit Events offers exhibition planning and management in Pune — stall design, 3D visualization, fabrication, branding, installation and dismantling for trade shows, expos and corporate exhibitions.",
+      "Plan impactful exhibitions with exhibition stall design and management in Pune. ColorKnit handles concepts, fabrication, branding and installation.",
     images: ["/images/og-image.jpg"],
   },
 };

@@ -8,25 +8,25 @@ import FaqAccordion from "@/components/FaqAccordion";
 import PartnerBanner from "@/components/PartnerBanner";
 
 export const metadata: Metadata = {
-  title: "Corporate Gifting Services in Pune | Customized Corporate Gifts – ColorKnit",
+  title: "Corporate Gifting Services in Pune | ColorKnit Events",
   description:
-    "Looking for corporate gifting services in Pune? ColorKnit offers employee welcome kits, festive gifts, customized corporate gifts, return gifts, trophies and awards for businesses.",
+    "Explore corporate gifting services in Pune with customised gifts, employee welcome kits, festive hampers, trophies and branded solutions by ColorKnit.",
   alternates: {
     canonical: "https://www.colorknit.in/services/corporate-gifting",
   },
   openGraph: {
-    title: "Corporate Gifting Services in Pune | Customized Corporate Gifts – ColorKnit",
+    title: "Corporate Gifting Services in Pune | ColorKnit Events",
     description:
-      "Looking for corporate gifting services in Pune? ColorKnit offers employee welcome kits, festive gifts, customized corporate gifts, return gifts, trophies and awards for businesses.",
+      "Explore corporate gifting services in Pune with customised gifts, employee welcome kits, festive hampers, trophies and branded solutions by ColorKnit.",
     url: "https://www.colorknit.in/services/corporate-gifting",
     type: "website",
     images: ["/images/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Corporate Gifting Services in Pune | Customized Corporate Gifts – ColorKnit",
+    title: "Corporate Gifting Services in Pune | ColorKnit Events",
     description:
-      "Looking for corporate gifting services in Pune? ColorKnit offers employee welcome kits, festive gifts, customized corporate gifts, return gifts, trophies and awards for businesses.",
+      "Explore corporate gifting services in Pune with customised gifts, employee welcome kits, festive hampers, trophies and branded solutions by ColorKnit.",
     images: ["/images/og-image.jpg"],
   },
 };

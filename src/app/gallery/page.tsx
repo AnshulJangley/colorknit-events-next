@@ -8,14 +8,14 @@ import GalleryGrid from "@/components/GalleryGrid";
 import PartnerBanner from "@/components/PartnerBanner";
 
 export const metadata: Metadata = {
-  title: "Event Gallery & Portfolio | ColorKnit Events Pune",
-  description: "Browse our extensive gallery of corporate conferences, annual days, gala dinners, MICE, exhibitions, and employee engagement events executed across Pune and India.",
+  title: "Corporate Event Gallery in Pune | ColorKnit Events",
+  description: "Explore the ColorKnit event gallery featuring corporate conferences, dealer meets, product launches, exhibitions, weddings and sports events.",
   alternates: {
     canonical: "https://www.colorknit.in/gallery",
   },
   openGraph: {
-    title: "Event Gallery & Portfolio | ColorKnit Events Pune",
-    description: "Browse our extensive gallery of corporate conferences, annual days, gala dinners, MICE, exhibitions, and employee engagement events executed across Pune and India.",
+    title: "Corporate Event Gallery in Pune | ColorKnit Events",
+    description: "Explore the ColorKnit event gallery featuring corporate conferences, dealer meets, product launches, exhibitions, weddings and sports events.",
     url: "https://www.colorknit.in/gallery",
     type: "website",
     images: ["/images/og-image.jpg"],

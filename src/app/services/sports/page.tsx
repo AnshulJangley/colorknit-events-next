@@ -10,14 +10,14 @@ import PartnerBanner from "@/components/PartnerBanner";
 export const metadata: Metadata = {
   title: "Sports Event Management in Pune | ColorKnit Events",
   description:
-    "Looking for sports event management in Pune? ColorKnit Events organises sports tournaments, cricket leagues, football and badminton competitions, corporate sports days and school sports events.",
+    "Choose sports event management in Pune by ColorKnit for corporate sports days, tournaments, cricket, football, badminton and engaging team experiences.",
   alternates: {
     canonical: "https://www.colorknit.in/services/sports",
   },
   openGraph: {
     title: "Sports Event Management in Pune | ColorKnit Events",
     description:
-      "Looking for sports event management in Pune? ColorKnit Events organises sports tournaments, cricket leagues, football and badminton competitions, corporate sports days and school sports events.",
+      "Choose sports event management in Pune by ColorKnit for corporate sports days, tournaments, cricket, football, badminton and engaging team experiences.",
     url: "https://www.colorknit.in/services/sports",
     type: "website",
     images: ["/images/og-image.jpg"],
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Sports Event Management in Pune | ColorKnit Events",
     description:
-      "Looking for sports event management in Pune? ColorKnit Events organises sports tournaments, cricket leagues, football and badminton competitions, corporate sports days and school sports events.",
+      "Choose sports event management in Pune by ColorKnit for corporate sports days, tournaments, cricket, football, badminton and engaging team experiences.",
     images: ["/images/og-image.jpg"],
   },
 };
