@@ -49,7 +49,13 @@ export const metadata: Metadata = {
     description: "Premier Annual Day and Gala Event Management Company in Pune & Pan India. Theme decor, artist management, stage fabrication and seamless execution.",
     url: "https://www.colorknitevents.com/annual-day-gala-events",
     type: "website",
-    images: ["/images/og-image.jpg"],
+    images: ["/images/photo1.jpg"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Corporate Annual Day Event Organisers in Pune | ColorKnit Events",
+    description: "Premier Annual Day and Gala Event Management Company in Pune & Pan India. Theme decor, artist management, stage fabrication and seamless execution.",
+    images: ["/images/photo1.jpg"],
   },
 };
 
@@ -110,13 +116,13 @@ export default function AnnualDayGalaEventsPage() {
             {/* Images Grid */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 w-full max-w-[1000px] mb-16">
               <div className="relative aspect-[3/4] md:aspect-[4/5] rounded-xl overflow-hidden shadow-sm">
-                <Image src="/images/photo7.jpg" alt="Photo Booth Fun" fill className="object-cover" />
+                <Image src="/images/photo7.jpg" alt="Annual celebration stage lighting" fill className="object-cover" />
               </div>
               <div className="relative aspect-[3/4] md:aspect-[4/5] rounded-xl overflow-hidden shadow-sm">
-                <Image src="/images/photo8.jpg" alt="Silver Backdrop" fill className="object-cover" />
+                <Image src="/images/photo8.jpg" alt="Live dance performance with stage effects" fill className="object-cover" />
               </div>
               <div className="relative aspect-[3/4] md:aspect-[4/5] rounded-xl overflow-hidden shadow-sm">
-                <Image src="/images/photo9.jpg" alt="Red Carpet" fill className="object-cover" />
+                <Image src="/images/our-work/Red Carpet Welcome.JPG" alt="Red Carpet Welcome" sizes="(max-width: 768px) 100vw, 33vw" fill className="object-cover" />
               </div>
             </div>
 
@@ -202,16 +208,16 @@ export default function AnnualDayGalaEventsPage() {
             {/* Images Grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 w-full max-w-[850px] mb-12">
               <div className="relative aspect-[4/3] rounded-md overflow-hidden shadow-sm">
-                <Image src="/images/photo10.jpg" alt="Neon Sign Decor" fill className="object-cover" />
+                <Image src="/images/photo2.jpg" alt="Presentation stage" sizes="(max-width: 768px) 100vw, 33vw" fill className="object-cover" />
               </div>
               <div className="relative aspect-[4/3] rounded-md overflow-hidden shadow-sm">
-                <Image src="/images/photo11.jpg" alt="Red Carpet Entrance" fill className="object-cover" />
+                <Image src="/images/our-work/Sales Meet.JPG" alt="Sales Meet" sizes="(max-width: 768px) 100vw, 33vw" fill className="object-cover" />
               </div>
               <div className="relative aspect-[4/3] rounded-md overflow-hidden shadow-sm">
-                <Image src="/images/photo12.jpg" alt="Award Ceremony" fill className="object-cover" />
+                <Image src="/images/our-work/Awards Night Event.JPG" alt="Awards Night Event" sizes="(max-width: 768px) 100vw, 33vw" fill className="object-cover" />
               </div>
               <div className="relative aspect-[4/3] rounded-md overflow-hidden shadow-sm">
-                <Image src="/images/photo13.jpg" alt="Bollywood Gala Theme" fill className="object-cover" />
+                <Image src="/images/our-work/Corporate Entertainment (2).JPG" alt="Corporate Entertainment" sizes="(max-width: 768px) 100vw, 33vw" fill className="object-cover" />
               </div>
             </div>
 
@@ -279,14 +285,14 @@ export default function AnnualDayGalaEventsPage() {
                   </div>
                 </div>
                 <div className="relative aspect-[4/3] rounded-lg overflow-hidden shadow-sm order-first md:order-last">
-                  <Image src="/images/photo14.jpg" alt="Bollywood Theme Party" fill className="object-cover" />
+                  <Image src="/images/our-work/Live Band For Corporate Event.JPG" alt="Live Band For Corporate Event" sizes="(max-width: 768px) 100vw, 33vw" fill className="object-cover" />
                 </div>
               </div>
 
               {/* Row 2 */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-center">
                 <div className="relative aspect-[4/3] rounded-lg overflow-hidden shadow-sm">
-                  <Image src="/images/photo15.jpg" alt="Yamaha Event" fill className="object-cover" />
+                  <Image src="/images/our-work/MICE Event.JPG" alt="MICE Event" sizes="(max-width: 768px) 100vw, 33vw" fill className="object-cover" />
                 </div>
                 <div className="flex flex-col gap-8">
                   <div>
@@ -323,7 +329,7 @@ export default function AnnualDayGalaEventsPage() {
                   </div>
                 </div>
                 <div className="relative aspect-[4/3] rounded-lg overflow-hidden shadow-sm order-first md:order-last">
-                  <Image src="/images/photo16.jpg" alt="Event Host" fill className="object-cover" />
+                  <Image src="/images/our-work/Large-Scale Corporate Conference.JPG" alt="Large-Scale Corporate Conference" sizes="(max-width: 768px) 100vw, 33vw" fill className="object-cover" />
                 </div>
               </div>
             </div>
@@ -367,7 +373,7 @@ export default function AnnualDayGalaEventsPage() {
               {/* Item 1 */}
               <div className="flex flex-col items-center gap-3">
                 <div className="relative aspect-square w-full rounded-sm overflow-hidden border-[6px] border-white shadow-sm">
-                  <Image src="/images/photo17.jpg" alt="Dhol Player" fill className="object-cover" />
+                  <Image src="/images/photo3.jpg" alt="Dance performance" sizes="(max-width: 768px) 100vw, 33vw" fill className="object-cover" />
                 </div>
                 <Link href="/gallery" className="flex items-center gap-1 text-[#444] hover:text-[#008484] text-[12px] font-medium transition-colors">
                   <ArrowRight size={14} />
@@ -378,7 +384,7 @@ export default function AnnualDayGalaEventsPage() {
               {/* Item 2 */}
               <div className="flex flex-col items-center gap-3">
                 <div className="relative aspect-square w-full rounded-sm overflow-hidden border-[6px] border-white shadow-sm">
-                  <Image src="/images/photo18.jpg" alt="Masquerade Masks" fill className="object-cover" />
+                  <Image src="/images/photo6.jpg" alt="Ballroom stage and seating" sizes="(max-width: 768px) 100vw, 33vw" fill className="object-cover" />
                 </div>
                 <Link href="/gallery" className="flex items-center gap-1 text-[#444] hover:text-[#008484] text-[12px] font-medium transition-colors">
                   <ArrowRight size={14} />
@@ -389,7 +395,7 @@ export default function AnnualDayGalaEventsPage() {
               {/* Item 3 */}
               <div className="flex flex-col items-center gap-3">
                 <div className="relative aspect-square w-full rounded-sm overflow-hidden border-[6px] border-white shadow-sm">
-                  <Image src="/images/photo19.jpg" alt="Photo Booth" fill className="object-cover" />
+                  <Image src="/images/our-work/Corporate Party Event.JPG" alt="Corporate Party Event" sizes="(max-width: 768px) 100vw, 33vw" fill className="object-cover" />
                 </div>
                 <Link href="/gallery" className="flex items-center gap-1 text-[#444] hover:text-[#008484] text-[12px] font-medium transition-colors">
                   <ArrowRight size={14} />

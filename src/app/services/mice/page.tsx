@@ -20,14 +20,13 @@ export const metadata: Metadata = {
       "Plan meetings, incentives, conferences and exhibitions with MICE event management in Pune by ColorKnit, with coordinated planning and execution.",
     url: "https://www.colorknitevents.com/services/mice",
     type: "website",
-    images: ["/images/og-image.jpg"],
+    images: ["/images/photo1.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "MICE Event Management Services in Pune | ColorKnit Events",
-    description:
-      "Plan meetings, incentives, conferences and exhibitions with MICE event management in Pune by ColorKnit, with coordinated planning and execution.",
-    images: ["/images/og-image.jpg"],
+    description: "Plan meetings, incentives, conferences and exhibitions with MICE event management in Pune by ColorKnit, with coordinated planning and execution.",
+    images: ["/images/photo1.jpg"],
   },
 };
 

@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     : `https://www.colorknitevents.com${post.image}`;
 
   return {
-    title: `${post.title} | ColorKnit Events Pune`,
+    title: post.seoTitle,
     description: post.excerpt,
     keywords: [
       post.category,
@@ -47,25 +47,22 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       canonical: postUrl,
     },
     openGraph: {
-      title: `${post.title} | ColorKnit Events Pune`,
+      title: post.seoTitle,
       description: post.excerpt,
       url: postUrl,
       type: "article",
-      publishedTime: post.date,
       authors: ["ColorKnit Editorial Team"],
       siteName: "ColorKnit Events Pune",
       images: [
         {
           url: imageUrl,
-          width: 1200,
-          height: 630,
           alt: post.title,
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${post.title} | ColorKnit Events Pune`,
+      title: post.seoTitle,
       description: post.excerpt,
       images: [imageUrl],
     },
@@ -91,7 +88,6 @@ export default async function BlogPostPage({ params }: PageProps) {
     headline: post.title,
     description: post.excerpt,
     image: imageUrl,
-    datePublished: post.date,
     author: {
       "@type": "Organization",
       name: "ColorKnit Editorial Team",
@@ -101,7 +97,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       name: "ColorKnit Events Pune",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.colorknitevents.com/images/logo.png",
+        url: "https://www.colorknitevents.com/images/logo.webp",
       },
     },
     mainEntityOfPage: {

@@ -36,14 +36,13 @@ export const metadata: Metadata = {
       "ColorKnit Events is a corporate event management company in Pune, planning conferences, dealer meets, annual events, client engagements and corporate celebrations.",
     url: "https://www.colorknitevents.com/corporate-events",
     type: "website",
-    images: ["/images/og-image.jpg"],
+    images: ["/images/photo1.jpg"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Corporate Event Management Company in Pune | ColorKnit",
-    description:
-      "ColorKnit Events is a corporate event management company in Pune, planning conferences, dealer meets, annual events, client engagements and corporate celebrations.",
-    images: ["/images/og-image.jpg"],
+    title: "Corporate Event Management in Pune | ColorKnit Events",
+    description: "Plan memorable business experiences with corporate event management in Pune by ColorKnit. We manage dealer meets, annual days, launches and more.",
+    images: ["/images/photo1.jpg"],
   },
 };
 

@@ -20,14 +20,13 @@ export const metadata: Metadata = {
       "Choose sports event management in Pune by ColorKnit for corporate sports days, tournaments, cricket, football, badminton and engaging team experiences.",
     url: "https://www.colorknitevents.com/services/sports",
     type: "website",
-    images: ["/images/og-image.jpg"],
+    images: ["/images/photo1.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Sports Event Management in Pune | ColorKnit Events",
-    description:
-      "Choose sports event management in Pune by ColorKnit for corporate sports days, tournaments, cricket, football, badminton and engaging team experiences.",
-    images: ["/images/og-image.jpg"],
+    description: "Choose sports event management in Pune by ColorKnit for corporate sports days, tournaments, cricket, football, badminton and engaging team experiences.",
+    images: ["/images/photo1.jpg"],
   },
 };
 

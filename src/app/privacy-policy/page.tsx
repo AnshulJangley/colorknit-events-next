@@ -18,14 +18,13 @@ export const metadata: Metadata = {
       "Learn how ColorKnit Events protects and handles your personal information across our corporate event management, exhibitions, and production services.",
     url: "https://www.colorknitevents.com/privacy-policy",
     type: "website",
-    images: ["/images/og-image.jpg"],
+    images: ["/images/photo1.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Privacy Policy | ColorKnit Events Pune",
-    description:
-      "Learn how ColorKnit Events protects and handles your personal information across our corporate event management, exhibitions, and production services.",
-    images: ["/images/og-image.jpg"],
+    description: "Read the Privacy Policy of ColorKnit Events (Colorknit Pvt. Ltd.). Learn how we collect, use, and protect your personal information when inquiring about or using our corporate event management services.",
+    images: ["/images/photo1.jpg"],
   },
 };
 

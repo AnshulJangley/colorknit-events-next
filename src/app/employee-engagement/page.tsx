@@ -18,7 +18,13 @@ export const metadata: Metadata = {
     description: "Boost employee morale and team spirit with expert employee engagement activities, team-building offsites, and corporate workshops in Pune & Pan India.",
     url: "https://www.colorknitevents.com/employee-engagement",
     type: "website",
-    images: ["/images/og-image.jpg"],
+    images: ["/images/photo1.jpg"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Employee Engagement Activities & Offsites Pune | ColorKnit Events",
+    description: "Boost employee morale and team spirit with expert employee engagement activities, team-building offsites, and corporate workshops in Pune & Pan India.",
+    images: ["/images/photo1.jpg"],
   },
 };
 

@@ -20,7 +20,7 @@ const cinzel = Cinzel({
 });
 
 export const metadata: Metadata = {
-  title: "Colorknit – #1 Corporate Event Management Company in Pune | Pan India",
+  title: "Corporate Event Management Company in Pune | ColorKnit",
   description:
     "Colorknit is a leading corporate event management company in Pune with 18+ years of experience and 3,600+ events executed across India. We specialise in annual day celebrations, conferences, product launches, employee engagement, and live experiences across Mumbai, Delhi, Bengaluru, Hyderabad, Chennai & pan India.",
   keywords: [
@@ -76,25 +76,24 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: "https://www.colorknitevents.com",
     siteName: "Colorknit – Corporate Event Management Company",
-    title: "Colorknit – #1 Corporate Event Management Company in Pune | Pan India",
+    title: "Corporate Event Management Company in Pune | ColorKnit",
     description:
       "18+ years of excellence in corporate event management. Colorknit delivers impactful conferences, annual days, product launches & employee engagement events across India.",
     images: [
       {
-        url: "/images/og-image.jpg",
-        width: 1200,
-        height: 630,
+        url: "/images/photo1.jpg",
+        width: 1920,
+        height: 1080,
         alt: "Colorknit Corporate Event Management Company – Pune, India",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Colorknit – #1 Corporate Event Management Company in Pune | Pan India",
+    title: "Corporate Event Management Company in Pune | ColorKnit",
     description:
       "3,600+ events. 18+ years. Pan India. Colorknit delivers world-class corporate event management from Pune to every corner of India.",
-    images: ["/images/og-image.jpg"],
-    creator: "@colorknit",
+    images: ["/images/photo1.jpg"],
   },
   category: "Event Management",
   verification: {
@@ -106,39 +105,31 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "@id": "https://www.colorknitevents.com",
-  name: "Colorknit Pvt Ltd",
+  name: "ColorKnit Events Pvt. Ltd.",
   description:
     "Leading corporate event management company in Pune with 18+ years of experience, delivering conferences, annual days, product launches and employee engagement events across pan India.",
   url: "https://www.colorknitevents.com",
-  telephone: "+91-XXXXXXXXXX",
+  telephone: "+919271114024",
+  logo: "https://www.colorknitevents.com/images/logo.webp",
+  image: "https://www.colorknitevents.com/images/photo1.jpg",
   email: "info@colorknitevents.com",
-  foundingDate: "2006",
   areaServed: [
     "Pune", "Mumbai", "Navi Mumbai", "Thane", "Nashik", "Goa",
     "Delhi", "Bengaluru", "Hyderabad", "Chennai", "Kolkata", "India"
   ],
   address: {
     "@type": "PostalAddress",
+    streetAddress: "Flat No. 303, 3rd Floor, Fortune House, Baner - Pashan Link Rd, Baner",
+    postalCode: "411045",
     addressLocality: "Pune",
     addressRegion: "Maharashtra",
     addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: "18.5204",
-    longitude: "73.8567",
   },
   sameAs: [
     "https://www.facebook.com/ColorKnitEvents/",
     "https://www.youtube.com/@ColorKnitEvents",
     "https://www.linkedin.com/company/colorknit-events-n-production/",
   ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: "320",
-    bestRating: "5",
-  },
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Event Management Services",
@@ -168,13 +159,9 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
         <meta name="geo.region" content="IN-MH" />
         <meta name="geo.placename" content="Pune, Maharashtra, India" />
-        <meta name="geo.position" content="18.5204;73.8567" />
-        <meta name="ICBM" content="18.5204, 73.8567" />
         <meta name="theme-color" content="#2b032d" />
-        <meta name="google-site-verification" content="MCBXfFfTX-5oW_kfXE08zPsd7vl0JROhLje2hEMv-lA" />
       </head>
       <body className="min-h-full flex flex-col overflow-x-hidden w-full max-w-full">
         {/* Google Tag Manager (noscript) */}

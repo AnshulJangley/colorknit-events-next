@@ -49,7 +49,13 @@ export const metadata: Metadata = {
     description: "Professional Town Hall and Rewards & Recognition (R&R) event management company in Pune & Pan India. Stage fabrication, AV production, live streaming and award trophies.",
     url: "https://www.colorknitevents.com/town-hall-rr",
     type: "website",
-    images: ["/images/og-image.jpg"],
+    images: ["/images/photo1.jpg"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Town Hall & R&R Event Organisers in Pune | ColorKnit Events",
+    description: "Professional Town Hall and Rewards & Recognition (R&R) event management company in Pune & Pan India. Stage fabrication, AV production, live streaming and award trophies.",
+    images: ["/images/photo1.jpg"],
   },
 };
 
@@ -103,7 +109,7 @@ export default function TownHallRRPage() {
 
               {/* Hero Image */}
               <div className="relative w-full max-w-[580px] aspect-[16/7] rounded-md overflow-hidden mb-10 shadow-sm">
-                <Image src="/images/photo20.jpg" alt="Town Hall - It's An Opportunity To Surprise & Delight" fill className="object-cover" />
+                <Image src="/images/our-work/Town Hall Event.JPG" alt="Town Hall - It's An Opportunity To Surprise & Delight" fill className="object-cover" />
                 <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
                   <p className="text-white text-[18px] md:text-[22px] font-bold text-center leading-snug px-4">
                     It&apos;s An Opportunity<br />To<br />Surprise & Delight

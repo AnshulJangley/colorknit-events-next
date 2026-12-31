@@ -37,7 +37,13 @@ export const metadata: Metadata = {
     description: "Plan an unforgettable corporate family day with ColorKnit Events Pune. Interactive carnival games, kids' zones, live entertainment, catering and venue sourcing across India.",
     url: "https://www.colorknitevents.com/family-day-outing",
     type: "website",
-    images: ["/images/og-image.jpg"],
+    images: ["/images/photo1.jpg"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Corporate Family Day Event Organisers in Pune | ColorKnit Events",
+    description: "Plan an unforgettable corporate family day with ColorKnit Events Pune. Interactive carnival games, kids' zones, live entertainment, catering and venue sourcing across India.",
+    images: ["/images/photo1.jpg"],
   },
 };
 
@@ -273,7 +279,7 @@ export default function FamilyDayOutingPage() {
                   <Image src="/images/photo8.jpg" alt="Shooting Game" fill className="object-cover" />
                 </div>
                 <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-sm">
-                  <Image src="/images/photo9.jpg" alt="Track Game" fill className="object-cover" />
+                  <Image src="/images/our-work/Family Day Activities.JPG" alt="Family day activities" fill className="object-cover" />
                 </div>
               </div>
               

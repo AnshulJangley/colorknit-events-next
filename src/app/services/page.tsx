@@ -20,14 +20,13 @@ export const metadata: Metadata = {
       "Explore event management services in Pune by ColorKnit, from corporate events and exhibitions to weddings, sports events, MICE and gifting.",
     url: "https://www.colorknitevents.com/services",
     type: "website",
-    images: ["/images/og-image.jpg"],
+    images: ["/images/photo1.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Event Management Services in Pune | ColorKnit Events",
-    description:
-      "Explore event management services in Pune by ColorKnit, from corporate events and exhibitions to weddings, sports events, MICE and gifting.",
-    images: ["/images/og-image.jpg"],
+    description: "Explore event management services in Pune by ColorKnit, from corporate events and exhibitions to weddings, sports events, MICE and gifting.",
+    images: ["/images/photo1.jpg"],
   },
 };
 

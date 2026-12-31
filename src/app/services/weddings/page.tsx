@@ -21,14 +21,13 @@ export const metadata: Metadata = {
       "Plan your celebration with wedding event management in Pune by ColorKnit Weddings, from creative decor and vendor coordination to seamless execution.",
     url: "https://www.colorknitevents.com/services/weddings",
     type: "website",
-    images: ["/images/og-image.jpg"],
+    images: ["/images/photo1.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Wedding Event Management in Pune | ColorKnit Weddings",
-    description:
-      "Plan your celebration with wedding event management in Pune by ColorKnit Weddings, from creative decor and vendor coordination to seamless execution.",
-    images: ["/images/og-image.jpg"],
+    description: "Plan your celebration with wedding event management in Pune by ColorKnit Weddings, from creative decor and vendor coordination to seamless execution.",
+    images: ["/images/photo1.jpg"],
   },
 };
 

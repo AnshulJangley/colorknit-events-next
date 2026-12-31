@@ -20,14 +20,13 @@ export const metadata: Metadata = {
       "Plan impactful exhibitions with exhibition stall design and management in Pune. ColorKnit handles concepts, fabrication, branding and installation.",
     url: "https://www.colorknitevents.com/services/exhibitions",
     type: "website",
-    images: ["/images/og-image.jpg"],
+    images: ["/images/photo1.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Exhibition Stall Design & Management in Pune | ColorKnit",
-    description:
-      "Plan impactful exhibitions with exhibition stall design and management in Pune. ColorKnit handles concepts, fabrication, branding and installation.",
-    images: ["/images/og-image.jpg"],
+    description: "Plan impactful exhibitions with exhibition stall design and management in Pune. ColorKnit handles concepts, fabrication, branding and installation.",
+    images: ["/images/photo1.jpg"],
   },
 };
 

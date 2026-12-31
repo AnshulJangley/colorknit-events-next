@@ -20,14 +20,13 @@ export const metadata: Metadata = {
       "Read event management blogs and guides from ColorKnit for corporate event planning, industry trends, budgeting, technology and memorable experiences.",
     url: "https://www.colorknitevents.com/blog",
     type: "website",
-    images: ["/images/og-image.jpg"],
+    images: ["/images/photo1.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Event Management Blog & Guides in Pune | ColorKnit Events",
-    description:
-      "Read event management blogs and guides from ColorKnit for corporate event planning, industry trends, budgeting, technology and memorable experiences.",
-    images: ["/images/og-image.jpg"],
+    description: "Read event management blogs and guides from ColorKnit for corporate event planning, industry trends, budgeting, technology and memorable experiences.",
+    images: ["/images/photo1.jpg"],
   },
 };
 

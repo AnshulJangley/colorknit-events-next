@@ -69,6 +69,7 @@ export default function ContactClient() {
         {/* Main Content Section */}
         <section id="enquiry" className="py-10 md:py-16 px-4">
           <div className="max-w-[1240px] mx-auto">
+            <h1 className="font-cinzel text-3xl font-bold text-[#1a1625] mb-8">Contact ColorKnit Events in Pune</h1>
             <div className="grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-10 lg:gap-12 items-start">
               {/* Left Column: Basic Info Form */}
               <div className="bg-white rounded-2xl p-6 sm:p-10 shadow-[0_8px_30px_rgb(0,0,0,0.06)] border border-[#f0eae1]">

@@ -1,3 +1,4 @@
+import { clientLogos } from "@/data/clientLogos";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -22,9 +23,9 @@ export const metadata: Metadata = {
     siteName: "Colorknit – Corporate Event Management Company",
     images: [
       {
-        url: "/images/og-image.jpg",
-        width: 1200,
-        height: 630,
+        url: "/images/photo1.jpg",
+        width: 1920,
+        height: 1080,
         alt: "Colorknit Corporate Event Management Company Pune",
       },
     ],
@@ -33,23 +34,22 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Colorknit – #1 Corporate Event Management Company in Pune | Pan India",
-    description:
-      "3,600+ events. 18+ years. Pan India. Colorknit delivers world-class corporate event management from Pune to every corner of India.",
-    images: ["/images/og-image.jpg"],
+    title: "Corporate Event Management Company in Pune | ColorKnit",
+    description: "Looking for a corporate event management company in Pune? ColorKnit plans conferences, annual days, dealer meets and launches across India.",
+    images: ["/images/photo1.jpg"],
   },
 };
 
 export default function Home() {
   const images = [
-    "/images/photo1.jpg",
-    "/images/photo2.jpg",
-    "/images/photo3.jpg",
-    "/images/photo4.jpg",
-    "/images/photo5.jpg",
-    "/images/photo6.jpg",
-    "/images/photo7.jpg",
-    "/images/photo8.jpg",
+    { src: "/images/photo1.jpg", alt: "Conference seating and presentation stage" },
+    { src: "/images/photo2.jpg", alt: "Speaker presentation on a panoramic LED screen" },
+    { src: "/images/photo3.jpg", alt: "Dance troupe performing under stage lights" },
+    { src: "/images/photo4.jpg", alt: "Conference room with banquet tables and a stage" },
+    { src: "/images/photo5.jpg", alt: "Commercial vehicle presentation on stage" },
+    { src: "/images/photo6.jpg", alt: "Corporate meeting in a ballroom" },
+    { src: "/images/photo7.jpg", alt: "Annual celebration with a purple stage lighting display" },
+    { src: "/images/photo8.jpg", alt: "Live performance with stage smoke effects" },
   ];
 
   return (
@@ -58,11 +58,11 @@ export default function Home() {
       {/* Photo Grid */}
       <main className="w-full max-w-full overflow-x-hidden">
         <div className="grid grid-cols-2 lg:grid-cols-4 w-full">
-          {images.map((src, index) => (
+          {images.map(({ src, alt }, index) => (
             <div key={index} className="relative w-full aspect-[4/3] lg:aspect-auto lg:h-[300px] overflow-hidden group">
               <Image 
                 src={src} 
-                alt={`Event Photo ${index + 1}`} 
+                alt={alt}
                 fill
                 className="object-cover group-hover:scale-105 transition-transform duration-300"
                 sizes="(max-width: 1024px) 50vw, 25vw"
@@ -265,12 +265,12 @@ export default function Home() {
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-[1200px] mx-auto mb-16 px-4">
             {[
-              { src: "/images/highlight1.jpg", label: "Corporate Annual Day Celebration" },
-              { src: "/images/highlight2.jpg", label: "Leadership Conference Event" },
-              { src: "/images/highlight3.jpg", label: "Corporate Anniversary Event" },
-              { src: "/images/highlight4.jpg", label: "Gala Dinner Event" },
-              { src: "/images/highlight5.jpg", label: "Celebrity Live Performance" },
-              { src: "/images/highlight6.jpg", label: "New Office Inauguration" },
+              { src: "/images/highlight1.jpg", label: "Outdoor Brand Activation" },
+              { src: "/images/highlight2.jpg", label: "Agricultural Equipment Exhibition" },
+              { src: "/images/highlight3.jpg", label: "Live Dance Performance" },
+              { src: "/images/highlight4.jpg", label: "Conference Stage Design" },
+              { src: "/images/highlight5.jpg", label: "Live Stage Entertainment" },
+              { src: "/images/highlight6.jpg", label: "Corporate Annual Celebration" },
             ].map((highlight, index) => (
               <div key={index} className="relative w-full h-[250px] rounded-lg overflow-hidden group shadow-lg">
                 <Image 
@@ -307,26 +307,18 @@ export default function Home() {
           </p>
 
           {/* Marquee Container */}
-          <div className="overflow-hidden w-full max-w-full relative py-4 mb-12 group">
-            <div className="flex w-max gap-6 px-4">
+          <div className="client-strip overflow-hidden w-full max-w-full relative py-4">
+            <div className="client-belt flex w-max" style={{ animationDuration: `${(clientLogos.length * 2.2).toFixed(1)}s` }}>
               {[0, 1].map((track) => (
-                <div key={track} className="flex w-max gap-6 animate-marquee-lr group-hover:[animation-play-state:paused]">
-                  {[
-                    "oie_4f0yDxTfOU9V.webp",
-                    "oie_fOMtanGo2lIp.webp",
-                    "oie_gtt8Bg6H4kcl.webp",
-                    "oie_MiRxT9q2fAff.webp",
-                    "oie_nBJ8X9qgakjW.webp",
-                    "oie_OV94nmdAgb7m.webp",
-                    "oie_UuUaFNPUpi9r.webp",
-                    "oie_VoKy5ZfvnoJm.webp"
-                  ].map((filename, index) => (
-                    <div key={`${track}-${index}`} className="w-[220px] h-[180px] shrink-0 flex items-center justify-center border border-gray-100 p-2 shadow-sm bg-white">
+                <div key={track} aria-hidden={track === 1} className="flex w-max gap-6 pr-6">
+                  {clientLogos.map(({ name, file }) => (
+                    <div key={file} className="w-[220px] h-[180px] shrink-0 flex items-center justify-center border border-gray-100 p-2 shadow-sm bg-white">
                       <div className="w-full h-full border border-gray-300 flex items-center justify-center p-2 bg-white">
                         <div className="relative w-full h-full">
                           <Image 
-                            src={`/images/clients/${filename}`} 
-                            alt={`ColorKnit Client ${index + 1}`}
+                            src={`/images/clients/${file}`}
+                            alt={track === 0 ? name : ""}
+                            sizes="184px"
                             fill
                             className="object-contain transition-transform duration-300 hover:scale-105"
                           />
@@ -340,7 +332,7 @@ export default function Home() {
           </div>
 
           <Link 
-            href="/about" 
+            href="/about#clients"
             className="inline-flex items-center gap-2 bg-[#00a8a8] hover:bg-[#008f8f] text-white px-6 py-2.5 rounded-sm text-[12px] font-bold tracking-wider transition-colors uppercase shadow-sm"
           >
             VIEW OUR CLIENTS LIST

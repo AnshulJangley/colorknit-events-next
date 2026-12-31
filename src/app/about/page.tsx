@@ -1,3 +1,4 @@
+import { clientLogos } from "@/data/clientLogos";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -19,14 +20,13 @@ export const metadata: Metadata = {
       "Meet ColorKnit Events, an event management company in Pune creating corporate events, exhibitions, weddings and memorable experiences across India.",
     url: "https://www.colorknitevents.com/about",
     type: "website",
-    images: ["/images/og-image.jpg"],
+    images: ["/images/photo1.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "About ColorKnit | Event Management Experts in Pune",
-    description:
-      "Meet ColorKnit Events, an event management company in Pune creating corporate events, exhibitions, weddings and memorable experiences across India.",
-    images: ["/images/og-image.jpg"],
+    description: "Meet ColorKnit Events, an event management company in Pune creating corporate events, exhibitions, weddings and memorable experiences across India.",
+    images: ["/images/photo1.jpg"],
   },
 };
 
@@ -48,16 +48,6 @@ export default function AboutPage() {
     { src: "/images/website-photos/About us/MICE & CONFERENCES.jpg", title: "National MICE Conference", category: "MICE" },
   ];
 
-  const clientLogos = [
-    "/images/clients/oie_4f0yDxTfOU9V.webp",
-    "/images/clients/oie_fOMtanGo2lIp.webp",
-    "/images/clients/oie_gtt8Bg6H4kcl.webp",
-    "/images/clients/oie_MiRxT9q2fAff.webp",
-    "/images/clients/oie_nBJ8X9qgakjW.webp",
-    "/images/clients/oie_OV94nmdAgb7m.webp",
-    "/images/clients/oie_UuUaFNPUpi9r.webp",
-    "/images/clients/oie_VoKy5ZfvnoJm.webp",
-  ];
 
   return (
     <>
@@ -297,7 +287,7 @@ export default function AboutPage() {
         </section>
 
         {/* 3. Our Clients Section */}
-        <section className="w-full bg-[#efedea] py-20 px-4">
+        <section id="clients" className="scroll-mt-24 w-full bg-[#efedea] py-20 px-4">
           <div className="max-w-6xl mx-auto text-center">
             <h2 className="font-cinzel text-[#847565] text-[14px] font-bold tracking-[0.2em] uppercase mb-2">
               3. Our Clients
@@ -308,14 +298,14 @@ export default function AboutPage() {
             <div className="w-[50px] h-[3px] bg-[#008484] mx-auto mb-10"></div>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 items-center">
-              {clientLogos.map((logo, idx) => (
+              {clientLogos.map(({ name, file }) => (
                 <div
-                  key={idx}
+                  key={file}
                   className="bg-white p-5 rounded-lg shadow-xs border border-gray-200 flex items-center justify-center aspect-[3/2] hover:shadow-md transition-shadow"
                 >
                   <Image
-                    src={logo}
-                    alt={`ColorKnit Client ${idx + 1}`}
+                    src={`/images/clients/${file}`}
+                    alt={name}
                     width={140}
                     height={60}
                     className="max-h-12 w-auto object-contain grayscale hover:grayscale-0 transition-all"

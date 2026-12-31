@@ -32,3 +32,18 @@
     color: #333;
   }
 }
+
+@keyframes client-scroll {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+
+.client-belt { animation: client-scroll linear infinite; }
+@media (hover: hover) {
+  .client-strip:hover .client-belt { animation-play-state: paused; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .client-strip { overflow-x: auto; }
+  .client-belt { animation: none; }
+  .client-belt [aria-hidden="true"] { display: none; }
+}

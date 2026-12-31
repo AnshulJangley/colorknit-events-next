@@ -20,14 +20,13 @@ export const metadata: Metadata = {
       "Explore corporate gifting services in Pune with customised gifts, employee welcome kits, festive hampers, trophies and branded solutions by ColorKnit.",
     url: "https://www.colorknitevents.com/services/corporate-gifting",
     type: "website",
-    images: ["/images/og-image.jpg"],
+    images: ["/images/photo1.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Corporate Gifting Services in Pune | ColorKnit Events",
-    description:
-      "Explore corporate gifting services in Pune with customised gifts, employee welcome kits, festive hampers, trophies and branded solutions by ColorKnit.",
-    images: ["/images/og-image.jpg"],
+    description: "Explore corporate gifting services in Pune with customised gifts, employee welcome kits, festive hampers, trophies and branded solutions by ColorKnit.",
+    images: ["/images/photo1.jpg"],
   },
 };
 

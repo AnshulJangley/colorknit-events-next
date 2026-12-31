@@ -2,6 +2,7 @@ export interface BlogPost {
   id: string;
   slug: string;
   title: string;
+  seoTitle: string;
   subtitle?: string;
   category: string;
   date: string;
@@ -15,6 +16,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: "1",
     slug: "best-event-management-company-in-pune",
+    seoTitle: "Choosing an Event Management Company in Pune | ColorKnit",
     title: "Best Event Management Company in Pune | Top Rated Event Planners",
     category: "Corporate Events",
     date: "November 2026",
@@ -45,6 +47,7 @@ From venue selection to final execution, we are recognized among the top event m
   {
     id: "2",
     slug: "family-day-event-management-company-pune",
+    seoTitle: "Corporate Family Day Events in Pune | ColorKnit",
     title: "Family Day Event Management Company in Pune | Corporate Family Events",
     category: "Corporate Events",
     date: "November 2026",
@@ -91,6 +94,7 @@ A family day event is a corporate gathering where employees bring their families
   {
     id: "3",
     slug: "corporate-event-management-in-pune",
+    seoTitle: "Corporate Events in Pune: A Planning Guide | ColorKnit",
     title: "Corporate Event Management in Pune – Complete Guide & Trends",
     category: "Corporate Events",
     date: "November 2026",
@@ -130,6 +134,7 @@ Corporate conferences require precision and structure. Professional planners man
   {
     id: "4",
     slug: "event-planners-company-in-pune",
+    seoTitle: "How to Choose an Event Planner in Pune | ColorKnit",
     title: "Event Planners Company in Pune – Your Complete Guide to Stress-Free Events",
     category: "Event Planning",
     date: "November 2026",
@@ -165,6 +170,7 @@ Planning an event is exciting, but it also comes with multiple responsibilities 
   {
     id: "5",
     slug: "event-management-company-in-pune-colorknit",
+    seoTitle: "Event Planning Services in Pune | ColorKnit",
     title: "Event Management Company in Pune – Colorknit Event N Production",
     category: "Corporate Events",
     date: "November 2026",
@@ -196,6 +202,7 @@ We provide complete corporate event solutions covering:
   {
     id: "6",
     slug: "trends-in-event-technology",
+    seoTitle: "Event Technology Trends for Planners | ColorKnit",
     title: "Trends in Event Technology and Its Impact on Event Management",
     category: "Event Technology",
     date: "November 2026",
@@ -224,6 +231,7 @@ Event technology has come a long way from paper registrations and walkie-talkies
   {
     id: "7",
     slug: "event-marketing-and-promotion-strategies",
+    seoTitle: "How to Promote an In-Person Event | ColorKnit",
     title: "Event Marketing and Promotion Strategies for Physical Events",
     category: "Event Planning",
     date: "November 2026",
@@ -249,6 +257,7 @@ Every successful event starts with a clear purpose and a structured promotional 
   {
     id: "8",
     slug: "importance-of-creativity-in-event-management",
+    seoTitle: "Why Creativity Matters in Event Planning | ColorKnit",
     title: "The Importance of Creativity in Event Management",
     category: "Event Planning",
     date: "November 2026",
@@ -274,6 +283,7 @@ Event management frequently presents unpredictable challenges. A creative mindse
   {
     id: "9",
     slug: "history-of-event-management",
+    seoTitle: "A Brief History of Event Management | ColorKnit",
     title: "From Humble Gatherings to Grand Spectacles: The History of Event Management",
     category: "Event Planning",
     date: "November 2026",
@@ -296,6 +306,7 @@ From ancient harvest celebrations and lavish Renaissance festivals to modern int
   {
     id: "10",
     slug: "how-to-do-successful-event-planning",
+    seoTitle: "7 Steps to Plan a Successful Event | ColorKnit",
     title: "How to Do Successful Event Planning: 7 Crucial Steps",
     category: "Event Planning",
     date: "November 2026",
@@ -321,6 +332,7 @@ Planning a major event is a complex journey, but breaking it down into structure
   {
     id: "11",
     slug: "types-of-events-managed-by-event-management-companies-pune",
+    seoTitle: "Types of Events Organised in Pune | ColorKnit",
     title: "Types of Events Managed by Event Management Companies in Pune",
     category: "Corporate Events",
     date: "November 2026",
@@ -345,6 +357,7 @@ Known as both the cultural capital of Maharashtra and the Oxford of the East, Pu
   {
     id: "12",
     slug: "the-power-of-exhibitions-accelerating-progress",
+    seoTitle: "How Exhibitions Help Businesses Grow | ColorKnit",
     title: "The Power of Exhibitions: Accelerating Progress and the Role of ColorKnit",
     category: "Exhibitions",
     date: "November 2026",
@@ -376,6 +389,7 @@ In the ever-evolving landscape of innovation, creativity, and business growth, e
   {
     id: "13",
     slug: "punes-wedding-market-innovation-and-tradition",
+    seoTitle: "Pune Weddings: Tradition and Innovation | ColorKnit",
     title: "Pune's Wedding Market: A Flourishing Hub of Innovation and Tradition",
     category: "Weddings",
     date: "November 2026",
@@ -411,6 +425,7 @@ From personalized welcome hampers and custom vows to exclusive couture and theat
   {
     id: "14",
     slug: "the-evolution-of-punes-corporate-event-market",
+    seoTitle: "How Corporate Events in Pune Have Changed | ColorKnit",
     title: "The Evolution of Pune's Corporate Event Market",
     category: "Corporate Events",
     date: "November 2026",

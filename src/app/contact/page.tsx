@@ -24,19 +24,18 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/images/og-image.jpg',
-        width: 1200,
-        height: 630,
+        url: '/images/photo1.jpg',
+        width: 1920,
+        height: 1080,
         alt: 'Contact ColorKnit Events Pune',
       },
     ],
   },
   twitter: {
-    card: 'summary_large_image',
-    title: 'Contact Us | ColorKnit Events Pune',
-    description:
-      'Connect with ColorKnit Events Pune for corporate event planning, annual days, conferences, exhibitions & pan-India event production.',
-    images: ['/images/og-image.jpg'],
+    card: "summary_large_image",
+    title: 'Contact Us | ColorKnit Events Pune – Plan Your Corporate Event',
+    description: 'Get in touch with ColorKnit Events Pune. Book a consultation or request a custom quote for corporate events, annual days, MICE, exhibitions and conferences across Pune & Pan India.',
+    images: ["/images/photo1.jpg"],
   },
 };
 
