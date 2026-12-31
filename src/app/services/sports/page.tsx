@@ -12,13 +12,13 @@ export const metadata: Metadata = {
   description:
     "Choose sports event management in Pune by ColorKnit for corporate sports days, tournaments, cricket, football, badminton and engaging team experiences.",
   alternates: {
-    canonical: "https://www.colorknit.in/services/sports",
+    canonical: "https://www.colorknitevents.com/services/sports",
   },
   openGraph: {
     title: "Sports Event Management in Pune | ColorKnit Events",
     description:
       "Choose sports event management in Pune by ColorKnit for corporate sports days, tournaments, cricket, football, badminton and engaging team experiences.",
-    url: "https://www.colorknit.in/services/sports",
+    url: "https://www.colorknitevents.com/services/sports",
     type: "website",
     images: ["/images/og-image.jpg"],
   },

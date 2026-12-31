@@ -12,13 +12,13 @@ export const metadata: Metadata = {
   description:
     "Plan meetings, incentives, conferences and exhibitions with MICE event management in Pune by ColorKnit, with coordinated planning and execution.",
   alternates: {
-    canonical: "https://www.colorknit.in/services/mice",
+    canonical: "https://www.colorknitevents.com/services/mice",
   },
   openGraph: {
     title: "MICE Event Management Services in Pune | ColorKnit Events",
     description:
       "Plan meetings, incentives, conferences and exhibitions with MICE event management in Pune by ColorKnit, with coordinated planning and execution.",
-    url: "https://www.colorknit.in/services/mice",
+    url: "https://www.colorknitevents.com/services/mice",
     type: "website",
     images: ["/images/og-image.jpg"],
   },

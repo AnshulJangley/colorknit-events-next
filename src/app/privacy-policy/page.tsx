@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Read the Privacy Policy of ColorKnit Events (Colorknit Pvt. Ltd.). Learn how we collect, use, and protect your personal information when inquiring about or using our corporate event management services.",
   alternates: {
-    canonical: "https://www.colorknit.in/privacy-policy",
+    canonical: "https://www.colorknitevents.com/privacy-policy",
   },
   openGraph: {
     title: "Privacy Policy | ColorKnit Events Pune",
     description:
       "Learn how ColorKnit Events protects and handles your personal information across our corporate event management, exhibitions, and production services.",
-    url: "https://www.colorknit.in/privacy-policy",
+    url: "https://www.colorknitevents.com/privacy-policy",
     type: "website",
     images: ["/images/og-image.jpg"],
   },
@@ -64,7 +64,7 @@ export default function PrivacyPolicyPage() {
       content: (
         <>
           <p className="mb-4">
-            We want to inform you that whenever you visit our website (<strong>https://www.colorknit.in</strong>), we collect information that your browser transmits to us, known as Log Data.
+            We want to inform you that whenever you visit our website (<strong>https://www.colorknitevents.com</strong>), we collect information that your browser transmits to us, known as Log Data.
           </p>
           <p className="mb-4">
             This Log Data may include details such as your device&apos;s Internet Protocol (&ldquo;IP&rdquo;) address, browser type and version, operating system, internet service provider, pages of our Service that you visit, the time and date of your visit, time spent on individual pages, search queries that referred you to our site, and other relevant diagnostic statistics.
@@ -221,7 +221,7 @@ export default function PrivacyPolicyPage() {
                 About ColorKnit Events &amp; This Policy
               </h2>
               <p className="text-[#555] text-[14.5px] leading-relaxed mb-4">
-                We, <strong>Colorknit Pvt. Ltd.</strong> (widely known as <strong>ColorKnit Events</strong>), operate the official website at <Link href="/" className="text-[#800020] font-semibold hover:underline">https://www.colorknit.in</Link>. ColorKnit Events provides corporate event management, annual day celebrations, conference &amp; seminar management, employee engagement activities, team-building offsites, corporate family days, town halls &amp; R&amp;R events, exhibition stall design &amp; fabrication, MICE, and corporate gifting services across Pune, Mumbai, Bengaluru, Hyderabad, Delhi NCR, and pan India.
+                We, <strong>Colorknit Pvt. Ltd.</strong> (widely known as <strong>ColorKnit Events</strong>), operate the official website at <Link href="/" className="text-[#800020] font-semibold hover:underline">https://www.colorknitevents.com</Link>. ColorKnit Events provides corporate event management, annual day celebrations, conference &amp; seminar management, employee engagement activities, team-building offsites, corporate family days, town halls &amp; R&amp;R events, exhibition stall design &amp; fabrication, MICE, and corporate gifting services across Pune, Mumbai, Bengaluru, Hyderabad, Delhi NCR, and pan India.
               </p>
               <p className="text-[#555] text-[14.5px] leading-relaxed">
                 This document serves to inform website visitors and clients regarding our policies concerning the collection, use, and disclosure of Personal Information for anyone who decides to use our website or engage our event planning and production services. If you choose to use our Service, you agree to the collection and use of information in accordance with this Privacy Policy.

@@ -14,13 +14,13 @@ export const metadata: Metadata = {
     'event management inquiry Pune',
   ],
   alternates: {
-    canonical: 'https://www.colorknit.in/contact',
+    canonical: 'https://www.colorknitevents.com/contact',
   },
   openGraph: {
     title: 'Contact Us | ColorKnit Events Pune',
     description:
       'Connect with ColorKnit Events Pune for corporate event planning, annual days, conferences, exhibitions & pan-India event production.',
-    url: 'https://www.colorknit.in/contact',
+    url: 'https://www.colorknitevents.com/contact',
     type: 'website',
     images: [
       {

@@ -12,13 +12,13 @@ export const metadata: Metadata = {
   description:
     "Plan impactful exhibitions with exhibition stall design and management in Pune. ColorKnit handles concepts, fabrication, branding and installation.",
   alternates: {
-    canonical: "https://www.colorknit.in/services/exhibitions",
+    canonical: "https://www.colorknitevents.com/services/exhibitions",
   },
   openGraph: {
     title: "Exhibition Stall Design & Management in Pune | ColorKnit",
     description:
       "Plan impactful exhibitions with exhibition stall design and management in Pune. ColorKnit handles concepts, fabrication, branding and installation.",
-    url: "https://www.colorknit.in/services/exhibitions",
+    url: "https://www.colorknitevents.com/services/exhibitions",
     type: "website",
     images: ["/images/og-image.jpg"],
   },

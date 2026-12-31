@@ -28,10 +28,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const postUrl = `https://www.colorknit.in/blog/${post.slug}`;
+  const postUrl = `https://www.colorknitevents.com/blog/${post.slug}`;
   const imageUrl = post.image.startsWith("http")
     ? post.image
-    : `https://www.colorknit.in${post.image}`;
+    : `https://www.colorknitevents.com${post.image}`;
 
   return {
     title: `${post.title} | ColorKnit Events Pune`,
@@ -80,10 +80,10 @@ export default async function BlogPostPage({ params }: PageProps) {
     notFound();
   }
 
-  const postUrl = `https://www.colorknit.in/blog/${post.slug}`;
+  const postUrl = `https://www.colorknitevents.com/blog/${post.slug}`;
   const imageUrl = post.image.startsWith("http")
     ? post.image
-    : `https://www.colorknit.in${post.image}`;
+    : `https://www.colorknitevents.com${post.image}`;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -101,7 +101,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       name: "ColorKnit Events Pune",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.colorknit.in/images/logo.png",
+        url: "https://www.colorknitevents.com/images/logo.png",
       },
     },
     mainEntityOfPage: {

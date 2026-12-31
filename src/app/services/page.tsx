@@ -12,13 +12,13 @@ export const metadata: Metadata = {
   description:
     "Explore event management services in Pune by ColorKnit, from corporate events and exhibitions to weddings, sports events, MICE and gifting.",
   alternates: {
-    canonical: "https://www.colorknit.in/services",
+    canonical: "https://www.colorknitevents.com/services",
   },
   openGraph: {
     title: "Event Management Services in Pune | ColorKnit Events",
     description:
       "Explore event management services in Pune by ColorKnit, from corporate events and exhibitions to weddings, sports events, MICE and gifting.",
-    url: "https://www.colorknit.in/services",
+    url: "https://www.colorknitevents.com/services",
     type: "website",
     images: ["/images/og-image.jpg"],
   },

@@ -28,13 +28,13 @@ export const metadata: Metadata = {
   description:
     "Plan memorable business experiences with corporate event management in Pune by ColorKnit. We manage dealer meets, annual days, launches and more.",
   alternates: {
-    canonical: "https://www.colorknit.in/corporate-events",
+    canonical: "https://www.colorknitevents.com/corporate-events",
   },
   openGraph: {
     title: "Corporate Event Management in Pune | ColorKnit Events",
     description:
       "ColorKnit Events is a corporate event management company in Pune, planning conferences, dealer meets, annual events, client engagements and corporate celebrations.",
-    url: "https://www.colorknit.in/corporate-events",
+    url: "https://www.colorknitevents.com/corporate-events",
     type: "website",
     images: ["/images/og-image.jpg"],
   },

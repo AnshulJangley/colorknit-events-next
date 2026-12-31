@@ -10,12 +10,12 @@ export const metadata: Metadata = {
   title: "HR & Team Engagement Event Gallery | ColorKnit Events Pune",
   description: "Browse our gallery of HR and Admin corporate initiative events, employee engagement activities, offsites, town halls, and team celebrations.",
   alternates: {
-    canonical: "https://www.colorknit.in/gallery/page/2",
+    canonical: "https://www.colorknitevents.com/gallery/page/2",
   },
   openGraph: {
     title: "HR & Team Engagement Event Gallery | ColorKnit Events Pune",
     description: "Browse our gallery of HR and Admin corporate initiative events, employee engagement activities, offsites, town halls, and team celebrations.",
-    url: "https://www.colorknit.in/gallery/page/2",
+    url: "https://www.colorknitevents.com/gallery/page/2",
     type: "website",
     images: ["/images/og-image.jpg"],
   },

@@ -12,13 +12,13 @@ export const metadata: Metadata = {
   description:
     "Explore corporate gifting services in Pune with customised gifts, employee welcome kits, festive hampers, trophies and branded solutions by ColorKnit.",
   alternates: {
-    canonical: "https://www.colorknit.in/services/corporate-gifting",
+    canonical: "https://www.colorknitevents.com/services/corporate-gifting",
   },
   openGraph: {
     title: "Corporate Gifting Services in Pune | ColorKnit Events",
     description:
       "Explore corporate gifting services in Pune with customised gifts, employee welcome kits, festive hampers, trophies and branded solutions by ColorKnit.",
-    url: "https://www.colorknit.in/services/corporate-gifting",
+    url: "https://www.colorknitevents.com/services/corporate-gifting",
     type: "website",
     images: ["/images/og-image.jpg"],
   },

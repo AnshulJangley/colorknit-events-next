@@ -8,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: "https://www.colorknit.in/sitemap.xml",
+    sitemap: "https://www.colorknitevents.com/sitemap.xml",
   };
 }
 

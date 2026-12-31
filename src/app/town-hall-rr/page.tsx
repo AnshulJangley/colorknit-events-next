@@ -42,12 +42,12 @@ export const metadata: Metadata = {
   title: "Town Hall & R&R Event Organisers in Pune | ColorKnit Events",
   description: "Professional Town Hall and Rewards & Recognition (R&R) event management company in Pune & Pan India. Stage fabrication, AV production, live streaming and award trophies.",
   alternates: {
-    canonical: "https://www.colorknit.in/town-hall-rr",
+    canonical: "https://www.colorknitevents.com/town-hall-rr",
   },
   openGraph: {
     title: "Town Hall & R&R Event Organisers in Pune | ColorKnit Events",
     description: "Professional Town Hall and Rewards & Recognition (R&R) event management company in Pune & Pan India. Stage fabrication, AV production, live streaming and award trophies.",
-    url: "https://www.colorknit.in/town-hall-rr",
+    url: "https://www.colorknitevents.com/town-hall-rr",
     type: "website",
     images: ["/images/og-image.jpg"],
   },

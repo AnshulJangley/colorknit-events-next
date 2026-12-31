@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   title: "Employee Engagement Activities & Offsites Pune | ColorKnit Events",
   description: "Boost employee morale and team spirit with expert employee engagement activities, team-building offsites, and corporate workshops in Pune & Pan India.",
   alternates: {
-    canonical: "https://www.colorknit.in/employee-engagement",
+    canonical: "https://www.colorknitevents.com/employee-engagement",
   },
   openGraph: {
     title: "Employee Engagement Activities & Offsites Pune | ColorKnit Events",
     description: "Boost employee morale and team spirit with expert employee engagement activities, team-building offsites, and corporate workshops in Pune & Pan India.",
-    url: "https://www.colorknit.in/employee-engagement",
+    url: "https://www.colorknitevents.com/employee-engagement",
     type: "website",
     images: ["/images/og-image.jpg"],
   },

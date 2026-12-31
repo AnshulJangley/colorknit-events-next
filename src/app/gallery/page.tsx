@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   title: "Corporate Event Gallery in Pune | ColorKnit Events",
   description: "Explore the ColorKnit event gallery featuring corporate conferences, dealer meets, product launches, exhibitions, weddings and sports events.",
   alternates: {
-    canonical: "https://www.colorknit.in/gallery",
+    canonical: "https://www.colorknitevents.com/gallery",
   },
   openGraph: {
     title: "Corporate Event Gallery in Pune | ColorKnit Events",
     description: "Explore the ColorKnit event gallery featuring corporate conferences, dealer meets, product launches, exhibitions, weddings and sports events.",
-    url: "https://www.colorknit.in/gallery",
+    url: "https://www.colorknitevents.com/gallery",
     type: "website",
     images: ["/images/og-image.jpg"],
   },

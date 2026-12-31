@@ -30,12 +30,12 @@ export const metadata: Metadata = {
   title: "Corporate Family Day Event Organisers in Pune | ColorKnit Events",
   description: "Plan an unforgettable corporate family day with ColorKnit Events Pune. Interactive carnival games, kids' zones, live entertainment, catering and venue sourcing across India.",
   alternates: {
-    canonical: "https://www.colorknit.in/family-day-outing",
+    canonical: "https://www.colorknitevents.com/family-day-outing",
   },
   openGraph: {
     title: "Corporate Family Day Event Organisers in Pune | ColorKnit Events",
     description: "Plan an unforgettable corporate family day with ColorKnit Events Pune. Interactive carnival games, kids' zones, live entertainment, catering and venue sourcing across India.",
-    url: "https://www.colorknit.in/family-day-outing",
+    url: "https://www.colorknitevents.com/family-day-outing",
     type: "website",
     images: ["/images/og-image.jpg"],
   },

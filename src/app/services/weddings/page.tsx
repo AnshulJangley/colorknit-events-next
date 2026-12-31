@@ -13,13 +13,13 @@ export const metadata: Metadata = {
     "Plan your celebration with wedding event management in Pune by ColorKnit Weddings, from creative decor and vendor coordination to seamless execution.",
   keywords: "Wedding Event Management, wedding planner in Pune, destination weddings Pune, wedding decor, catering coordination",
   alternates: {
-    canonical: "https://www.colorknit.in/services/weddings",
+    canonical: "https://www.colorknitevents.com/services/weddings",
   },
   openGraph: {
     title: "Wedding Event Management in Pune | ColorKnit Weddings",
     description:
       "Plan your celebration with wedding event management in Pune by ColorKnit Weddings, from creative decor and vendor coordination to seamless execution.",
-    url: "https://www.colorknit.in/services/weddings",
+    url: "https://www.colorknitevents.com/services/weddings",
     type: "website",
     images: ["/images/og-image.jpg"],
   },

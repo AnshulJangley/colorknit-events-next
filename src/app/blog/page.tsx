@@ -12,13 +12,13 @@ export const metadata: Metadata = {
   description:
     "Read event management blogs and guides from ColorKnit for corporate event planning, industry trends, budgeting, technology and memorable experiences.",
   alternates: {
-    canonical: "https://www.colorknit.in/blog",
+    canonical: "https://www.colorknitevents.com/blog",
   },
   openGraph: {
     title: "Event Management Blog & Guides in Pune | ColorKnit Events",
     description:
       "Read event management blogs and guides from ColorKnit for corporate event planning, industry trends, budgeting, technology and memorable experiences.",
-    url: "https://www.colorknit.in/blog",
+    url: "https://www.colorknitevents.com/blog",
     type: "website",
     images: ["/images/og-image.jpg"],
   },

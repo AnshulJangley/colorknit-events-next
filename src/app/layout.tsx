@@ -45,10 +45,10 @@ export const metadata: Metadata = {
     "gala dinner event management",
     "MICE event management India",
   ],
-  authors: [{ name: "Colorknit Pvt Ltd", url: "https://www.colorknit.in" }],
+  authors: [{ name: "Colorknit Pvt Ltd", url: "https://www.colorknitevents.com" }],
   creator: "Colorknit Pvt Ltd",
   publisher: "Colorknit Pvt Ltd",
-  metadataBase: new URL("https://www.colorknit.in"),
+  metadataBase: new URL("https://www.colorknitevents.com"),
   icons: {
     icon: [
       { url: "/favicon.ico" },
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://www.colorknit.in",
+    url: "https://www.colorknitevents.com",
     siteName: "Colorknit – Corporate Event Management Company",
     title: "Colorknit – #1 Corporate Event Management Company in Pune | Pan India",
     description:
@@ -105,13 +105,13 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://www.colorknit.in",
+  "@id": "https://www.colorknitevents.com",
   name: "Colorknit Pvt Ltd",
   description:
     "Leading corporate event management company in Pune with 18+ years of experience, delivering conferences, annual days, product launches and employee engagement events across pan India.",
-  url: "https://www.colorknit.in",
+  url: "https://www.colorknitevents.com",
   telephone: "+91-XXXXXXXXXX",
-  email: "info@colorknit.in",
+  email: "info@colorknitevents.com",
   foundingDate: "2006",
   areaServed: [
     "Pune", "Mumbai", "Navi Mumbai", "Thane", "Nashik", "Goa",

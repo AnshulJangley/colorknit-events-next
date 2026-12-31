@@ -42,12 +42,12 @@ export const metadata: Metadata = {
   title: "Corporate Annual Day Event Organisers in Pune | ColorKnit Events",
   description: "Premier Annual Day and Gala Event Management Company in Pune & Pan India. Theme decor, artist management, stage fabrication and seamless execution.",
   alternates: {
-    canonical: "https://www.colorknit.in/annual-day-gala-events",
+    canonical: "https://www.colorknitevents.com/annual-day-gala-events",
   },
   openGraph: {
     title: "Corporate Annual Day Event Organisers in Pune | ColorKnit Events",
     description: "Premier Annual Day and Gala Event Management Company in Pune & Pan India. Theme decor, artist management, stage fabrication and seamless execution.",
-    url: "https://www.colorknit.in/annual-day-gala-events",
+    url: "https://www.colorknitevents.com/annual-day-gala-events",
     type: "website",
     images: ["/images/og-image.jpg"],
   },
