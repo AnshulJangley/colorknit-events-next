@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import {
   MapPin,
   Phone,
@@ -36,27 +36,35 @@ export default function ContactClient() {
   const update = (key: string, value: string) =>
     setForm((prev) => ({ ...prev, [key]: value }));
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState('');
+  const submission = useRef('');
+
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (!form.name || !form.email || !form.phone) return;
-
-    const messageLines = [
-      `*New Inquiry – ColorKnit Events*`,
-      ``,
-      `*Full Name:* ${form.name}`,
-      `*Email Address:* ${form.email}`,
-      `*Phone Number:* ${form.phone}`,
-      form.city ? `*Preferred City:* ${form.city}` : '',
-      form.date ? `*Preferred Date:* ${form.date}` : '',
-      form.message ? `*Message:* ${form.message}` : '',
-    ].filter(Boolean);
-
-    const waUrl = `https://wa.me/${CONTACT_INFO.whatsapp}?text=${encodeURIComponent(
-      messageLines.join('\n')
-    )}`;
-
-    window.open(waUrl, '_blank');
-    setSubmitted(true);
+    if (sending) return;
+    const website = new FormData(e.currentTarget).get('website');
+    if (!form.name.trim() || !/^[+\d\s().-]+$/.test(form.phone) || !/^\d{7,15}$/.test(form.phone.replace(/\D/g, ''))) {
+      setError('Please enter your name and a phone number with 7 to 15 digits.');
+      return;
+    }
+    setError('');
+    setSending(true);
+    try {
+      submission.current ||= crypto.randomUUID();
+      const response = await fetch('/api/leads', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...form, website, id: submission.current }),
+      });
+      if (!response.ok || !(await response.json()).ok) throw new Error();
+      submission.current = '';
+      setSubmitted(true);
+    } catch {
+      setError('We could not confirm your enquiry. Please try again or email info@colorknitevents.com.');
+    } finally {
+      setSending(false);
+    }
   };
 
   const mapUrl = `https://www.google.com/maps/search/?api=1&query=Fortune+House+Baner+Pashan+Link+Rd+Baner+Pune+Maharashtra+411045`;
@@ -82,17 +90,9 @@ export default function ContactClient() {
                       We&apos;ve Got Your Message!
                     </h2>
                     <p className="text-[#666] text-[15px] leading-relaxed max-w-md mx-auto mb-8">
-                      Thank you for reaching out to ColorKnit Events. Our event specialist will connect with you within 24 hours. Can&apos;t wait? WhatsApp us directly!
+                      Thank you for reaching out to ColorKnit Events. Our event specialist will connect with you within 24 hours.
                     </p>
                     <div className="flex flex-wrap gap-4 justify-center">
-                      <a
-                        href={`https://wa.me/${CONTACT_INFO.whatsapp}?text=Hi%20ColorKnit%20Events,%20I%20just%20submitted%20my%20details%20on%20your%20website.`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20ba59] text-white px-7 py-3 rounded-full text-[13px] font-bold tracking-wider uppercase shadow-md transition"
-                      >
-                        WhatsApp Us Directly
-                      </a>
                       <button
                         onClick={() => {
                           setSubmitted(false);
@@ -117,7 +117,8 @@ export default function ContactClient() {
                     </div>
 
                     {/* Basic Info Form */}
-                    <form onSubmit={handleSubmit} className="flex flex-col gap-5">
+                    <form onSubmit={handleSubmit} aria-busy={sending}>
+                      <fieldset disabled={sending} className="flex flex-col gap-5">
                       <div>
                         <h2 className="font-cinzel text-2xl sm:text-[28px] font-bold text-[#1a1625] mb-1">
                           Tell us about yourself
@@ -127,6 +128,7 @@ export default function ContactClient() {
                         </p>
                       </div>
 
+                      <input type="text" name="website" hidden tabIndex={-1} autoComplete="off" />
                       {/* Full Name */}
                       <div>
                         <label className="text-[13px] font-medium text-gray-700 block mb-1.5">
@@ -135,7 +137,7 @@ export default function ContactClient() {
                         <input
                           type="text"
                           required
-                          value={form.name}
+                          maxLength={120} value={form.name}
                           onChange={(e) => update('name', e.target.value)}
                           placeholder="Priya & Rahul Sharma"
                           className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[14.5px] text-gray-800 placeholder:text-gray-300 focus:outline-none focus:border-[#800020] focus:ring-2 focus:ring-[#800020]/15 transition"
@@ -150,7 +152,7 @@ export default function ContactClient() {
                         <input
                           type="email"
                           required
-                          value={form.email}
+                          maxLength={254} value={form.email}
                           onChange={(e) => update('email', e.target.value)}
                           placeholder="hello@youremail.com"
                           className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[14.5px] text-gray-800 placeholder:text-gray-300 focus:outline-none focus:border-[#800020] focus:ring-2 focus:ring-[#800020]/15 transition"
@@ -165,12 +167,18 @@ export default function ContactClient() {
                         <input
                           type="tel"
                           required
-                          value={form.phone}
+                          maxLength={30} value={form.phone}
                           onChange={(e) => update('phone', e.target.value)}
                           placeholder="+91 98765 43210"
                           className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[14.5px] text-gray-800 placeholder:text-gray-300 focus:outline-none focus:border-[#800020] focus:ring-2 focus:ring-[#800020]/15 transition"
                         />
                       </div>
+
+                      <label className="text-[13px] font-medium text-gray-700">
+                        Event city (optional)
+                        <input type="text" maxLength={120} value={form.city} onChange={(e) => update('city', e.target.value)}
+                          placeholder="Pune" className="block mt-1.5 w-full border border-gray-200 rounded-xl px-4 py-3 text-[14.5px] focus:border-[#800020]" />
+                      </label>
 
                       {/* Preferred Date */}
                       <div>
@@ -191,7 +199,7 @@ export default function ContactClient() {
                           Requirements / Notes (Optional)
                         </label>
                         <textarea
-                          value={form.message}
+                          maxLength={3000} value={form.message}
                           onChange={(e) => update('message', e.target.value)}
                           rows={3}
                           placeholder="Tell us what event you are planning or any specific requirements..."
@@ -199,17 +207,18 @@ export default function ContactClient() {
                         />
                       </div>
 
-                      {/* Action Button */}
+                      {error && <p role="alert" className="text-sm text-red-800">{error}</p>}
                       <button
-                        type="submit"
+                        type="submit" disabled={sending}
                         className="w-full mt-2 bg-[#800020] hover:bg-[#68001a] text-white py-3.5 px-6 rounded-full font-semibold text-[14px] tracking-wide transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer"
                       >
-                        Continue →
+                        {sending ? 'Sending…' : 'Submit enquiry'}
                       </button>
 
                       <p className="text-[12px] text-gray-400 text-center">
-                        🔒 Your details are safe with us. No spam, ever.
+                        We use your details to respond to your enquiry. <a className="underline" href="/privacy-policy">Privacy policy</a>
                       </p>
+                      </fieldset>
                     </form>
                   </>
                 )}
