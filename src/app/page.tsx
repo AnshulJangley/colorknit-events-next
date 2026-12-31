@@ -2,7 +2,7 @@ import { clientLogos } from "@/data/clientLogos";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { CalendarCheck, Wallet, Sparkles, Presentation, MonitorPlay, Speaker, Projector, Headphones, ArrowRight, List, Plus, Star, User, MessageCircle, Phone, Mail } from "lucide-react";
+import { ArrowRight, List, Plus, Star, User, MessageCircle, Phone, Mail } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FaqAccordion from "@/components/FaqAccordion";
@@ -165,62 +165,29 @@ export default function Home() {
             From creative concepts and venue transformation to branding, entertainment, technical production, and on-site execution, we manage every aspect of your event with attention to detail and professional expertise.
           </p>
           
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-12 max-w-[1100px] mx-auto">
-            <div className="flex flex-col items-center group">
-              <div className="w-[120px] h-[120px] bg-[#a47b31] rounded-xl border-[4px] border-white shadow-sm flex items-center justify-center text-white mb-5 transition-transform group-hover:-translate-y-2 cursor-pointer">
-                <CalendarCheck size={50} strokeWidth={1.5} />
-              </div>
-              <span className="text-gray-600 text-[13px] font-semibold">Event Planning</span>
-            </div>
-            
-            <div className="flex flex-col items-center group">
-              <div className="w-[120px] h-[120px] bg-[#a47b31] rounded-xl border-[4px] border-white shadow-sm flex items-center justify-center text-white mb-5 transition-transform group-hover:-translate-y-2 cursor-pointer">
-                <Wallet size={50} strokeWidth={1.5} />
-              </div>
-              <span className="text-gray-600 text-[13px] font-semibold">Event Budgeting</span>
-            </div>
-            
-            <div className="flex flex-col items-center group">
-              <div className="w-[120px] h-[120px] bg-[#a47b31] rounded-xl border-[4px] border-white shadow-sm flex items-center justify-center text-white mb-5 transition-transform group-hover:-translate-y-2 cursor-pointer">
-                <Sparkles size={50} strokeWidth={1.5} />
-              </div>
-              <span className="text-gray-600 text-[13px] font-semibold">Event Decoration</span>
-            </div>
-            
-            <div className="flex flex-col items-center group">
-              <div className="w-[120px] h-[120px] bg-[#a47b31] rounded-xl border-[4px] border-white shadow-sm flex items-center justify-center text-white mb-5 transition-transform group-hover:-translate-y-2 cursor-pointer">
-                <Presentation size={50} strokeWidth={1.5} />
-              </div>
-              <span className="text-gray-600 text-[13px] font-semibold">Event Branding</span>
-            </div>
-            
-            <div className="flex flex-col items-center group">
-              <div className="w-[120px] h-[120px] bg-[#a47b31] rounded-xl border-[4px] border-white shadow-sm flex items-center justify-center text-white mb-5 transition-transform group-hover:-translate-y-2 cursor-pointer">
-                <MonitorPlay size={50} strokeWidth={1.5} />
-              </div>
-              <span className="text-gray-600 text-[13px] font-semibold">Event Stage</span>
-            </div>
-            
-            <div className="flex flex-col items-center group">
-              <div className="w-[120px] h-[120px] bg-[#a47b31] rounded-xl border-[4px] border-white shadow-sm flex items-center justify-center text-white mb-5 transition-transform group-hover:-translate-y-2 cursor-pointer">
-                <Speaker size={50} strokeWidth={1.5} />
-              </div>
-              <span className="text-gray-600 text-[13px] font-semibold">Light & Sound</span>
-            </div>
-            
-            <div className="flex flex-col items-center group">
-              <div className="w-[120px] h-[120px] bg-[#a47b31] rounded-xl border-[4px] border-white shadow-sm flex items-center justify-center text-white mb-5 transition-transform group-hover:-translate-y-2 cursor-pointer">
-                <Projector size={50} strokeWidth={1.5} />
-              </div>
-              <span className="text-gray-600 text-[13px] font-semibold">Audio-Visuals</span>
-            </div>
-            
-            <div className="flex flex-col items-center group">
-              <div className="w-[120px] h-[120px] bg-[#a47b31] rounded-xl border-[4px] border-white shadow-sm flex items-center justify-center text-white mb-5 transition-transform group-hover:-translate-y-2 cursor-pointer">
-                <Headphones size={50} strokeWidth={1.5} />
-              </div>
-              <span className="text-gray-600 text-[13px] font-semibold">Professional Team</span>
-            </div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-x-5 md:gap-x-8 gap-y-9 max-w-[1100px] mx-auto">
+            {[
+              ["Event Planning", "event-planning"],
+              ["Event Budgeting", "event-budgeting"],
+              ["Event Decoration", "event-decoration"],
+              ["Event Branding", "event-branding"],
+              ["Event Stage", "event-stage"],
+              ["Light & Sound", "light-sound"],
+              ["Audio-Visuals", "audio-visuals"],
+              ["Professional Team", "professional-team"],
+            ].map(([label, image]) => (
+              <figure key={image} className="flex flex-col items-center group">
+                <Image
+                  src={`/images/production/${image}.png`}
+                  alt=""
+                  width={1024}
+                  height={1024}
+                  sizes="(max-width: 410px) 44vw, 180px"
+                  className="w-full max-w-[180px] h-auto rounded-xl border-4 border-white shadow-sm motion-safe:transition-transform motion-safe:group-hover:-translate-y-1"
+                />
+                <figcaption className="mt-4 text-gray-600 text-sm font-semibold">{label}</figcaption>
+              </figure>
+            ))}
           </div>
         </section>
 
