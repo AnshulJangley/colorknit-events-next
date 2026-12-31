@@ -30,6 +30,16 @@ export const metadata: Metadata = {
   },
 };
 
+// Compensate for blank margins inside individual logo files in this grid only.
+const logoScale: Record<string, number> = {
+  Adient: 1.22, ALUCOBOND: 1.12, "Asian Paints": 1.08,
+  "Birla Tyres": 1.28, CERA: 1.06, Duravit: 1.7, Greaves: 1.24,
+  IAC: 1.8, "IIM Kozhikode": 1.12, Kirloskar: 1.36,
+  Kubota: 1.09, Marquardt: 2.06, "Premium Transmission": 1.85,
+  Spiro: 1.29, "Axis Bank": 1.22, Deepak: 1.13, "Alfa Laval": 1.14,
+  "Zamil Steel": 1.42, "Chesiano Pizza": 1.32,
+};
+
 export default function AboutPage() {
   const whyChoosePoints = [
     "Understanding your objectives, audience and expectations from day one",
@@ -301,15 +311,18 @@ export default function AboutPage() {
               {clientLogos.map(({ name, file }) => (
                 <div
                   key={file}
-                  className="bg-white p-5 rounded-lg shadow-xs border border-gray-200 flex items-center justify-center aspect-[3/2] hover:shadow-md transition-shadow"
+                  className="relative overflow-hidden bg-white rounded-lg shadow-xs border border-gray-200 aspect-[3/2] hover:shadow-md transition-shadow"
                 >
-                  <Image
-                    src={`/images/clients/${file}`}
-                    alt={name}
-                    width={140}
-                    height={60}
-                    className="max-h-12 w-auto object-contain grayscale hover:grayscale-0 transition-all"
-                  />
+                  <div className="absolute inset-x-[7%] inset-y-[10%]">
+                    <Image
+                      src={`/images/clients/${file}`}
+                      alt={name}
+                      fill
+                      sizes="(min-width: 1184px) 234px, (min-width: 640px) 22vw, 43vw"
+                      style={{ transform: `scale(${logoScale[name] ?? 1})` }}
+                      className="object-contain grayscale hover:grayscale-0 transition-[filter]"
+                    />
+                  </div>
                 </div>
               ))}
             </div>
